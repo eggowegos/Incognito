@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-commerce playbook</title>
+<meta name="claude:search" content="A long, Apple-style animated field guide to dropshipping and e-commerce: finding products people want, making ads that stop the scroll, building stores that convert, running the numbers and staying within the rules. Readers scroll through cinematic sections and use a profit simulator, a product scorecard, a hook library with copy buttons, an awareness-level explorer and a tappable product-page anatomy. Black, white and grey design with big type, a glowing phone ad mock-up and scroll animations. Also called a dropshipping guide, ad creative handbook or online store playbook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.documentElement.classList.add('js');
+  setTimeout(function(){ if(!window.__pbok) document.documentElement.classList.remove('js'); }, 3000);
+}
+</script>
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#000000);
+  --alt:light-dark(#f5f5f7,#0c0c0e);
+  --card:light-dark(#ffffff,#1c1c1e);
+  --ink:light-dark(#1d1d1f,#f5f5f7);
+  --mute:light-dark(#6e6e73,#a1a1a6);
+  --line:light-dark(#d2d2d7,#38383a);
+  --blue:light-dark(#0066cc,#2997ff);
+  --btn:light-dark(#0071e3,#0071e3);
+  --hot:light-dark(#d94f00,#ff8a3d);
+  --good:light-dark(#0a7d34,#32d74b);
+  --bad:light-dark(#d70015,#ff6961);
+  --grad:linear-gradient(90deg,#ff7a18,#ff2d55);
+  --r:24px;
+  --f:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,"Helvetica Neue",Arial,sans-serif;
+  --fd:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter",system-ui,"Helvetica Neue",Arial,sans-serif;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #2997ff;outline-offset:3px;border-radius:8px}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}
+h1,h2,h3,h4{font-family:var(--fd);letter-spacing:-.022em;margin:0;font-weight:700}
+h2{font-size:clamp(34px,5.4vw,64px);line-height:1.05;max-width:19ch;margin-bottom:.45em}
+h3{font-size:clamp(21px,2.1vw,26px);line-height:1.15;margin-bottom:.45em;font-weight:650}
+h4{font-size:19px;line-height:1.25;margin-bottom:.35em;font-weight:650}
+p{margin:0 0 1em;max-width:68ch}
+ul,ol{padding-left:1.2em;margin:0 0 1em}li{margin-bottom:.35em}
+.band{padding-block:clamp(72px,10vw,150px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--alt)}
+.dark{background:#000;color:#f5f5f7;--card:#1c1c1e;--alt:#141416;--ink:#f5f5f7;--mute:#a1a1a6;--line:#38383a;--blue:#2997ff;--hot:#ff8a3d;--good:#32d74b;--bad:#ff6961}
+.wrap{max-width:1160px;margin-inline:auto}
+.ey{font-weight:600;font-size:clamp(17px,1.6vw,21px);color:var(--hot);margin:0 0 12px}
+.lede{font-size:clamp(19px,2.1vw,24px);line-height:1.38;font-weight:500;color:var(--mute);max-width:42ch;margin:0 0 1.6em}
+.lede b,.card b{color:var(--ink);font-weight:600}
+.mute{color:var(--mute)}
+.small{font-size:14px;color:var(--mute);line-height:1.5}
+.src{font-size:13px;color:var(--mute);margin-top:.6em;display:block}
+.src a{color:var(--mute);text-decoration:underline;text-underline-offset:2px}
+.sp{height:clamp(36px,5vw,64px)}
+.g2,.g3,.g4{display:grid;gap:clamp(14px,2vw,24px)}
+@media(min-width:700px){.g2,.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:var(--card);border-radius:var(--r);padding:clamp(22px,2.6vw,34px);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.band:not(.alt):not(.dark) .card{background:var(--alt)}
+@media(hover:hover){.card.lift:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 24px 50px -24px rgba(0,0,0,.35)}}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.big{font:700 clamp(26px,3vw,34px)/1.1 var(--fd);letter-spacing:-.02em;margin-bottom:.4em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:999px;background:var(--btn);color:#fff;font:600 17px var(--f);border:0;cursor:pointer}
+.btn:hover{text-decoration:none;background:#0077ed}
+.btn.ghost{background:transparent;color:var(--blue);border:1px solid currentColor}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px var(--f);cursor:pointer}
+.pill[aria-pressed=true],.pill[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dark .pill[aria-pressed=true]{background:#f5f5f7;color:#000}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td b{font-weight:600}
+.tbl{background:var(--card);border-radius:var(--r);padding:8px clamp(10px,2vw,22px)}
+.band:not(.alt):not(.dark) .tbl{background:var(--alt)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--mute);font-size:13px;font-weight:600}.stack td:empty{display:none}}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(46px) scale(.985);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.08s}.js .rv.d2{transition-delay:.16s}.js .rv.d3{transition-delay:.24s}.js .rv.d4{transition-delay:.32s}.js .rv.d5{transition-delay:.4s}
+
+/* nav */
+.nav{position:relative;z-index:50;background:rgba(22,22,23,.82);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);color:#f5f5f7;border-bottom:1px solid rgba(255,255,255,.08)}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+.nav .in{max-width:1160px;margin:auto;display:flex;align-items:center;gap:14px;min-height:52px;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.brand{font:700 17px var(--fd);color:#fff;white-space:nowrap;letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+.nav .scroll{display:flex;gap:2px;scrollbar-width:none;flex:1;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.nav .scroll::-webkit-scrollbar{display:none}
+.nav .scroll a{color:#c7c7cc;font-size:13px;padding:0 11px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap}
+.nav .scroll a:hover{color:#fff;text-decoration:none}
+.nav .scroll a.on{color:#fff;background:rgba(255,255,255,.14)}
+
+/* hero */
+.hero{background:#000;color:#f5f5f7;overflow:hidden;position:relative;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,110px)}
+.hero .wrap{display:grid;gap:clamp(24px,4vw,56px);align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
+.hero .ey{color:#ff8a3d}
+.hero h1{font-size:clamp(46px,7.4vw,96px);line-height:1;font-weight:800;letter-spacing:-.04em;margin:0 0 .35em;max-width:11ch}
+.hero .lede{color:#a1a1a6;max-width:34ch}.hero .lede b{color:#f5f5f7}
+.hero .btn.ghost{color:#2997ff}
+.hero .meta{margin-top:28px;font-size:14px;color:#86868b}
+.up{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}
+.up.d1{animation-delay:.12s}.up.d2{animation-delay:.24s}.up.d3{animation-delay:.36s}.up.d4{animation-delay:.5s}
+@keyframes up{from{opacity:0;transform:translateY(34px)}}
+
+.stage{position:relative;display:grid;place-items:center;min-height:clamp(470px,56vw,660px)}
+.halo{position:absolute;inset:4% 0;background:radial-gradient(closest-side,rgba(255,122,24,.55),rgba(255,45,85,.22) 55%,transparent 75%);animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.65;transform:scale(1.07)}}
+.phone{position:relative;width:clamp(230px,26vw,292px);aspect-ratio:9/19.5;border-radius:46px;background:linear-gradient(145deg,#3a3a3d,#121214 40%,#2b2b2e);padding:9px;box-shadow:0 50px 90px -30px rgba(0,0,0,.9),inset 0 0 0 1px rgba(255,255,255,.12)}
+.hero .phone{animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+.scr{position:relative;height:100%;border-radius:38px;overflow:hidden;background:#140c14;color:#fff;font-family:var(--f)}
+.island{position:absolute;top:17px;left:50%;width:31%;height:24px;transform:translateX(-50%);background:#000;border-radius:20px;z-index:5}
+.room{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 38%,#4a1f12 0%,#22111a 55%,#0d0a12 100%)}
+.lamp{position:absolute;left:50%;top:22%;width:78%;transform:translateX(-50%);overflow:visible}
+.orbglow{animation:orb 4s ease-in-out infinite;transform-origin:100px 95px}
+@keyframes orb{50%{opacity:.55;transform:scale(1.08)}}
+.cap{position:absolute;left:50%;top:13%;transform:translateX(-50%);width:84%;text-align:center;font:700 clamp(13px,1.25vw,15px)/1.25 var(--f);z-index:3}
+.cap span{background:#fff;color:#111;padding:3px 7px;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.rail{position:absolute;right:9px;bottom:24%;display:grid;gap:14px;justify-items:center;z-index:3;font-size:11px;font-weight:600}
+.rail svg{width:28px;height:28px;display:block;margin:0 auto 2px;fill:#fff}
+.rail .lk svg{fill:#ff2d55;animation:like 8s infinite}
+@keyframes like{0%,30%{transform:scale(1)}33%{transform:scale(1.3)}36%,100%{transform:scale(1)}}
+.foot{position:absolute;left:12px;right:52px;bottom:30px;z-index:3;font-size:12px;line-height:1.35}
+.foot b{font-size:13px}.foot .sp2{opacity:.75;font-weight:500}
+.foot p{margin:4px 0 9px;font-size:12px}
+.shop{display:block;width:100%;min-height:34px;border-radius:9px;background:#fff;color:#111;font:700 13px var(--f);border:0;animation:tap 8s infinite}
+@keyframes tap{0%,62%{transform:scale(1);background:#fff}65%{transform:scale(.93);background:#ffd7b5}70%,100%{transform:scale(1);background:#fff}}
+.prog{position:absolute;left:12px;right:12px;bottom:14px;height:3px;border-radius:3px;background:rgba(255,255,255,.25);z-index:3;overflow:hidden}
+.prog i{display:block;height:100%;background:#fff;transform-origin:0 50%;animation:prog 8s linear infinite}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hearts{position:absolute;right:16px;bottom:36%;width:30px;height:10px;z-index:4}
+.hearts svg{position:absolute;left:0;bottom:0;width:20px;fill:#ff2d55;opacity:0;animation:heart 3.2s ease-out infinite}
+.hearts svg:nth-child(2){animation-delay:.8s;--x:-14px;fill:#ff7a18}.hearts svg:nth-child(3){animation-delay:1.6s;--x:10px}.hearts svg:nth-child(4){animation-delay:2.4s;--x:-6px;fill:#fff}
+@keyframes heart{0%{opacity:0;transform:translate(0,0) scale(.5)}15%{opacity:1}100%{opacity:0;transform:translate(var(--x,8px),-170px) scale(1.15)}}
+.chip{position:absolute;z-index:6;background:rgba(255,255,255,.94);color:#1d1d1f;border-radius:16px;padding:10px 14px;font:600 14px/1.25 var(--f);box-shadow:0 18px 40px -12px rgba(0,0,0,.6);white-space:nowrap}
+.chip small{display:block;font-weight:500;color:#6e6e73;font-size:12px}
+.chip b{font-size:18px}
+.c1{top:9%;left:0;animation:float 6s ease-in-out infinite}
+.c2{top:50%;right:0;animation:pop 8s infinite}
+.c3{bottom:9%;left:2%;animation:pop2 8s infinite}
+@media(max-width:600px){.c1{top:36%}.c3{bottom:22%}.chip{padding:8px 12px;font-size:13px}.chip b{font-size:16px}}
+@keyframes pop{0%,64%{opacity:0;transform:translateY(12px) scale(.9)}70%,94%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-8px)}}
+@keyframes pop2{0%,74%{opacity:0;transform:translateY(12px) scale(.9)}80%,96%{opacity:1;transform:none}100%{opacity:0}}
+.illus{text-align:center;font-size:13px;color:#86868b;margin:10px 0 0}
+
+/* short version */
+.take .k{font:800 clamp(34px,3.6vw,46px)/1 var(--fd);letter-spacing:-.03em;margin-bottom:14px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.todo{display:grid;gap:14px;margin-top:clamp(28px,4vw,48px)}
+@media(min-width:900px){.todo{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.todo div{border-top:2px solid var(--ink);padding-top:16px}
+.todo b{display:block;font:650 19px/1.25 var(--fd);margin-bottom:6px}
+
+/* stats */
+.stats{display:grid;gap:clamp(28px,4vw,48px) clamp(20px,3vw,40px);margin-top:clamp(28px,4vw,56px)}
+@media(min-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat .n{display:block;font:800 clamp(46px,5vw,72px)/1 var(--fd);letter-spacing:-.045em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:12px;white-space:nowrap}
+.stat p{font-size:17px;color:var(--mute);margin:0}.stat p b{color:var(--ink)}
+.tl{display:grid;gap:0;margin-top:clamp(36px,5vw,64px);border-left:2px solid var(--line);padding-left:22px}
+.tl div{position:relative;padding-bottom:22px}
+.tl div::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--hot)}
+.tl b{display:block;font:650 15px var(--f);color:var(--hot)}
+@media(min-width:900px){.tl{grid-template-columns:repeat(5,minmax(0,1fr));border-left:0;padding-left:0;border-top:2px solid var(--line);gap:20px}.tl div{padding-top:22px}.tl div::before{left:0;top:-7px}}
+
+/* flow */
+.flow{display:grid;margin:clamp(28px,4vw,48px) 0}
+@media(min-width:900px){.flow{grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr) 54px minmax(0,1fr) 54px minmax(0,1fr);align-items:stretch}}
+.node{background:var(--card);border-radius:20px;padding:22px}
+.node h4{margin-bottom:6px}.node p{font-size:15px;color:var(--mute);margin:0}
+.node .who{font-size:13px;font-weight:600;color:var(--hot);display:block;margin-bottom:6px}
+.lnk{position:relative;height:44px}
+.lnk::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--line)}
+.lnk i{position:absolute;left:50%;top:0;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--hot);animation:dn 1.8s linear infinite}
+@keyframes dn{from{transform:translateY(0);opacity:0}20%{opacity:1}80%{opacity:1}to{transform:translateY(34px);opacity:0}}
+@media(min-width:900px){.lnk{height:auto}.lnk::before{left:0;right:0;top:50%;bottom:auto;width:auto;height:2px;margin:0}.lnk i{top:50%;left:0;margin:-5px 0 0;animation-name:rt}}
+@keyframes rt{from{transform:translateX(0);opacity:0}20%{opacity:1}80%{opacity:1}to{transform:translateX(44px);opacity:0}}
+.steps{display:grid;gap:12px;counter-reset:s}
+@media(min-width:800px){.steps.row{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.step{position:relative;padding:20px;border-radius:20px;background:var(--card)}
+.band:not(.alt):not(.dark) .step,.band:not(.alt):not(.dark) .node{background:var(--alt)}
+.step b{display:block;font:650 18px var(--fd);margin-bottom:4px}
+.step span{font-size:15px;color:var(--mute)}
+.step .bar{height:6px;border-radius:6px;background:var(--line);margin-top:14px;overflow:hidden}
+.step .bar i{display:block;height:100%;background:var(--grad);border-radius:6px}
+
+/* scorecard */
+.scoreW{display:grid;gap:24px}
+@media(min-width:1000px){.scoreW{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start}}
+.ringW{display:flex;align-items:center;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.ring{position:relative;width:120px;height:120px;flex:none}
+.ring svg{width:120px;height:120px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:11}
+.ring .trk{stroke:var(--line)}
+.ring .arc{stroke:url(#rg);stroke-linecap:round;stroke-dasharray:326.7;stroke-dashoffset:326.7;transition:stroke-dashoffset .8s cubic-bezier(.2,.7,.2,1)}
+.ring .num{position:absolute;inset:0;display:grid;place-items:center;font:800 34px var(--fd);letter-spacing:-.03em}
+.ring .num small{font-size:13px;font-weight:600;color:var(--mute);display:block;text-align:center;letter-spacing:0;margin-top:-6px}
+#scoreV{font:600 19px/1.3 var(--fd);margin:0;max-width:24ch}
+.crit{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.crit label{display:flex;gap:14px;align-items:flex-start;padding:12px 14px;border-radius:16px;background:var(--bg);cursor:pointer;min-height:44px;transition:background .3s}
+.alt .crit label{background:var(--alt)}
+.crit input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--btn);flex:none}
+.crit b{display:block;font-weight:600;font-size:16px}
+.crit span{font-size:14px;color:var(--mute);display:block}
+.crit em{font-style:normal;font-size:13px;color:var(--mute);margin-left:auto;flex:none;padding-left:8px}
+.rs{display:grid;gap:12px}
+.rs .step{background:var(--card)}
+
+/* ladder */
+.lad{display:flex;align-items:flex-end;gap:clamp(6px,1vw,12px);height:200px;margin:clamp(24px,3vw,40px) 0 0}
+.lad button{flex:1;border:0;border-radius:16px 16px 6px 6px;background:light-dark(#e8e8ed,#2c2c2e);color:var(--ink);font:600 clamp(12px,1.3vw,15px)/1.2 var(--f);padding:12px 6px;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;text-align:center;transition:background .4s,color .4s,transform .4s;min-height:44px}
+.lad button[aria-selected=true]{background:var(--ink);color:var(--bg);transform:translateY(-6px)}
+.ladP{margin-top:18px;display:grid;gap:18px}
+@media(min-width:900px){.ladP{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ladP .card h4{color:var(--hot);font-size:15px;font-family:var(--f);letter-spacing:0}
+.ladP q{font:600 19px/1.35 var(--fd);quotes:"“" "”"}
+.call{border-radius:var(--r);padding:clamp(22px,3vw,40px);background:var(--ink);color:var(--bg);margin-top:clamp(28px,4vw,48px)}
+.call h3{color:inherit}.call p{opacity:.85}.call a{color:inherit;text-decoration:underline}
+.call .src,.call .src a{color:inherit;opacity:.75}
+
+/* anatomy of an ad */
+.anat{display:grid;gap:clamp(20px,4vw,64px);margin-top:clamp(24px,4vw,48px)}
+.anat .ph{display:none}
+@media(min-width:900px){.anat{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.anat .ph{display:grid;place-items:center;position:sticky;top:76px;height:calc(100vh - 100px)}}
+.anat .phone{width:min(300px,calc((100vh - 170px) * 9 / 19.5))}
+.sc{position:absolute;inset:0;opacity:0;transition:opacity .7s ease}
+.sc.on{opacity:1}
+.tc{position:absolute;left:14px;top:52px;z-index:4;background:rgba(0,0,0,.55);color:#fff;border-radius:8px;padding:3px 8px;font:600 11px var(--f)}
+.s1 .room{background:radial-gradient(120% 70% at 50% 38%,#2b3140 0%,#161922 60%,#0b0c10 100%)}
+.s2 .room{background:radial-gradient(120% 70% at 50% 38%,#7a3415 0%,#3a1512 55%,#110a10 100%)}
+.s3 .room{background:linear-gradient(#2a2a2e,#141416)}
+.s4 .room{background:radial-gradient(120% 70% at 50% 30%,#5c2412 0%,#24101a 60%,#0d0a12 100%)}
+.rays{position:absolute;left:50%;top:22%;width:90%;transform:translateX(-50%);opacity:.9}
+.rev{position:absolute;left:10%;right:10%;top:30%;display:grid;gap:10px}
+.rev div{background:#fff;border-radius:12px;padding:10px 12px;color:#111}
+.rev .st{color:#ff9f0a;font-size:13px;letter-spacing:1px}
+.rev i{display:block;height:7px;border-radius:4px;background:#d2d2d7;margin-top:6px}
+.rev i+i{width:70%}
+.rev small{display:block;font-size:10px;color:#6e6e73;margin-top:6px}
+.offer{position:absolute;left:10%;right:10%;top:58%;background:#fff;color:#111;border-radius:14px;padding:12px;text-align:center;font-size:12px}
+.offer b{display:block;font-size:18px}
+.offer s{color:#6e6e73}
+.beats{display:grid}
+.beat{padding-block:24px}
+@media(min-width:900px){.beat{min-height:78vh;display:flex;flex-direction:column;justify-content:center}.js .beat{opacity:.28;transition:opacity .6s}.js .beat.on{opacity:1}}
+.beat .t{font:700 15px var(--f);color:var(--hot);margin-bottom:8px}
+.beat h3{font-size:clamp(28px,3.4vw,44px);line-height:1.06;letter-spacing:-.03em}
+.beat ul{color:var(--mute)}.beat li b{color:var(--ink)}
+.mini{display:none}
+@media(max-width:899px){.mini{display:block;margin:0 auto 18px;width:190px}.mini .phone{width:190px;border-radius:34px;padding:7px}.mini .scr{border-radius:28px}.mini .island{top:13px;height:18px}}
+.rules{display:grid;gap:12px;margin-top:clamp(28px,4vw,48px)}
+@media(min-width:800px){.rules{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rules div{border-top:1px solid var(--line);padding-top:14px}
+.rules b{display:block;margin-bottom:4px}
+.rules span{color:var(--mute);font-size:15px}
+
+/* hooks */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.hooks{display:grid;gap:12px}
+@media(min-width:700px){.hooks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.hooks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hook{display:flex;flex-direction:column;gap:12px;justify-content:space-between;background:var(--alt);border-radius:20px;padding:20px}
+.hook q{font:600 18px/1.35 var(--fd);quotes:"“" "”"}
+.hook q.v{quotes:none}
+.hook .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{font-size:13px;color:var(--mute);font-weight:600}
+.cp{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--blue);font:600 14px var(--f);cursor:pointer}
+.cp:hover{border-color:var(--blue)}
+
+/* carousel */
+.car{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(270px,340px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin;outline:0}
+.car>article{scroll-snap-align:start;background:var(--card);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;min-height:330px}
+.car .vis{height:120px;border-radius:16px;margin:-6px -6px 18px;position:relative;overflow:hidden;background:var(--alt)}
+.car h3{font-size:22px}
+.car p{font-size:15px;color:var(--mute)}
+.car dl{margin:auto 0 0;font-size:14px;display:grid;gap:6px}
+.car dt{font-weight:600;color:var(--ink)}.car dd{margin:0 0 4px;color:var(--mute)}
+.carN{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}
+.carN button{width:44px;height:44px;border-radius:50%;border:0;background:var(--card);color:var(--ink);font:600 20px var(--f);cursor:pointer}
+.alt .carN button{background:var(--card)}
+.v1{background:linear-gradient(135deg,#ffd9c2,#ff9a8b)}.v2{background:linear-gradient(135deg,#c7e3ff,#7fb3ff)}.v3{background:linear-gradient(90deg,#3a3a3f 50%,#ffb36b 50%)}
+.v4{background:linear-gradient(135deg,#ffe8a3,#ffc04d)}.v5{background:linear-gradient(90deg,#d2d2d7 50%,#7ee0a1 50%)}.v6{background:linear-gradient(135deg,#e5d5c5,#b08968)}
+.v7{background:linear-gradient(#36c06b,#1f8a48)}.v8{background:linear-gradient(135deg,#f5f5f7,#d2d2d7)}.v9{background:linear-gradient(135deg,#fff,#f5f5f7)}.v10{background:linear-gradient(135deg,#ffcfdf,#ff8fb1)}.v11{background:linear-gradient(135deg,#d7f0ff,#9fd3ff)}
+.vis span{position:absolute;left:14px;bottom:12px;background:rgba(0,0,0,.72);color:#fff;font:600 12px var(--f);border-radius:8px;padding:4px 8px}
+
+/* code */
+.code{background:var(--card);border-radius:20px;overflow:hidden}
+.alt .code{background:var(--card)}
+.band:not(.alt):not(.dark) .code{background:var(--alt)}
+.code .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px 0 20px}
+.code .hd b{font:650 17px var(--fd)}
+.code pre{margin:0;padding:14px 20px 22px;font:14px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+
+/* funnel */
+.fun{display:grid;gap:10px;margin:clamp(24px,3vw,40px) 0}
+.fun .fr{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+@media(min-width:800px){.fun .fr{grid-template-columns:200px minmax(0,1fr) 170px;align-items:center;gap:18px}}
+.fun .lb b{display:block;font-weight:600}.fun .lb span{font-size:14px;color:var(--mute)}
+.fun .tr{height:44px;border-radius:12px;background:var(--alt);overflow:hidden}
+.fun .tr i{display:block;height:100%;border-radius:12px;background:var(--grad);min-width:6px;transform-origin:0 50%;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.js .fun:not(.in) .tr i{transform:scaleX(0)}
+.fun .v{font:700 22px var(--fd);letter-spacing:-.02em}.fun .v small{display:block;font:500 13px var(--f);color:var(--mute);letter-spacing:0}
+.struct{display:grid;gap:12px;margin-top:20px}
+@media(min-width:900px){.struct{grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1fr);align-items:center}}
+.struct .arrow{text-align:center;font-size:24px;color:var(--mute)}
+@media(max-width:899px){.struct .arrow{transform:rotate(90deg)}}
+
+/* simulator */
+.sim{display:grid;gap:24px}
+@media(min-width:1000px){.sim{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+.ctl{display:grid;gap:4px}
+.ctl label{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 12px;font-size:15px;font-weight:500}
+.ctl output{font:700 17px var(--fd);text-align:right}
+.ctl input[type=range]{grid-column:1/-1;width:100%;min-height:36px;accent-color:var(--btn);margin:0}
+.ctl .grp{font-size:13px;color:var(--mute);font-weight:600;margin:14px 0 4px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.res .kp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.res .kp div{background:var(--alt);border-radius:18px;padding:16px}
+.res .kp b{display:block;font:800 clamp(26px,3vw,34px)/1.1 var(--fd);letter-spacing:-.03em}
+.res .kp span{font-size:13px;color:var(--mute);font-weight:600}
+.wf{display:grid;gap:8px;margin:6px 0 18px}
+.wf .wr{display:grid;grid-template-columns:104px minmax(0,1fr) 72px;gap:10px;align-items:center;font-size:14px}
+.wf .wt{height:22px;border-radius:7px;background:var(--alt);overflow:hidden}
+.wf .wt i{display:block;height:100%;border-radius:7px;background:var(--mute);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.wf .wr.ads i{background:#ff7a18}.wf .wr.pos i{background:var(--good)}.wf .wr.neg i{background:var(--bad)}
+.wf .wr span:last-child{text-align:right;font-weight:600}
+#verdict{font:600 18px/1.4 var(--fd);margin:0 0 6px}
+#verdict.ok{color:var(--good)}#verdict.no{color:var(--bad)}
+.ber{display:grid;gap:8px;margin-top:10px}
+.ber .wr{display:grid;grid-template-columns:110px minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:14px}
+.ber .wt{height:18px;border-radius:6px;background:var(--alt);overflow:hidden}.ber .wt i{display:block;height:100%;background:var(--ink);opacity:.8;border-radius:6px}
+
+/* anatomy */
+.anaW{display:grid;gap:24px;margin-top:clamp(24px,3vw,40px)}
+@media(min-width:900px){.anaW{grid-template-columns:380px minmax(0,1fr);align-items:start}.anaR{position:sticky;top:84px}}
+.wire{max-width:380px;width:100%;margin-inline:auto;background:var(--card);border-radius:36px;padding:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35),inset 0 0 0 1px var(--line);display:grid;gap:8px}
+.blk{display:block;width:100%;text-align:left;border:1.5px solid transparent;border-radius:14px;background:var(--alt);color:var(--ink);font:500 13px/1.3 var(--f);padding:10px 12px;cursor:pointer;position:relative;transition:border-color .3s,transform .3s}
+.blk:hover{border-color:var(--line)}
+.blk[aria-pressed=true]{border-color:var(--hot);transform:scale(1.015)}
+.blk .lab{position:absolute;right:8px;top:8px;background:var(--ink);color:var(--bg);font:600 11px var(--f);border-radius:6px;padding:2px 6px}
+.blk[aria-pressed=true] .lab{background:var(--hot);color:#fff}
+.wb-bar{text-align:center;background:var(--ink);color:var(--bg)}
+.wb-bar .lab{background:var(--bg);color:var(--ink)}
+.wb-gal{height:190px;background:radial-gradient(70% 70% at 50% 45%,#ffb347,#ff5e3a 45%,#2a1410 75%);color:#fff;display:flex;align-items:flex-end}
+.wb-gal .dots{display:flex;gap:6px;margin:0 auto}
+.wb-gal .dots i{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.3);display:block}
+.wb-gal .dots i:first-child{background:rgba(255,255,255,.85)}
+.stars{color:#ff9f0a;letter-spacing:1px}
+.wb-t{font:700 18px/1.2 var(--fd)}
+.wb-p b{font:700 20px var(--fd)}.wb-p s{color:var(--mute);margin-left:6px}.wb-p em{font-style:normal;color:var(--hot);font-weight:600;margin-left:6px}
+.qty{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:4px}
+.qty span{border:1.5px solid var(--line);border-radius:10px;padding:6px 4px;text-align:center;font-size:12px;background:var(--card)}
+.qty span.sel{border-color:var(--ink)}
+.atc{text-align:center;background:var(--btn);color:#fff;font:600 15px var(--f);padding:13px}
+.atc .lab{background:#fff;color:#111}
+.ln{display:block;height:7px;border-radius:4px;background:var(--line);margin-top:6px}
+.ln.s{width:60%}
+.anaD h3{margin-bottom:.3em}
+.anaD .why{font-size:15px;color:var(--mute)}
+
+/* checklist */
+.chk{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+@media(min-width:800px){.chk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--alt);min-height:44px;cursor:pointer;font-size:15px}
+.chk input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--btn);flex:none}
+.chk input:checked+span{color:var(--mute);text-decoration:line-through}
+.prog2{display:flex;align-items:center;gap:14px;margin:0 0 16px;font-weight:600}
+.prog2 .tr{flex:1;height:8px;border-radius:8px;background:var(--alt);overflow:hidden}
+.prog2 .tr i{display:block;height:100%;background:var(--grad);transition:width .5s}
+
+/* flows */
+.flows{display:grid;gap:14px}
+.fl{display:grid;gap:10px;background:var(--card);border-radius:20px;padding:20px}
+@media(min-width:900px){.fl{grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:center}}
+.fl h4{margin:0}.fl .when{font-size:13px;color:var(--mute);font-weight:600}
+.dots2{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dots2 span{background:var(--alt);border-radius:999px;padding:6px 12px;font-size:14px}
+.dots2 i{font-style:normal;color:var(--mute)}
+.alt .dots2 span{background:var(--alt)}
+.fl .dots2 span{background:var(--alt)}
+
+/* plan */
+.plan{display:grid;gap:16px;margin-top:clamp(28px,4vw,48px)}
+@media(min-width:800px){.plan{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1150px){.plan{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.wk{background:var(--card);border-radius:var(--r);padding:26px;position:relative;overflow:hidden}
+.wk .w{font:800 54px/1 var(--fd);letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wk h3{margin-top:6px}
+.wk ul{color:var(--mute);font-size:15px;padding-left:1.1em}
+.mist{display:grid;gap:0;counter-reset:m}
+@media(min-width:800px){.mist{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}}
+.mist div{border-top:1px solid var(--line);padding:18px 0}
+.mist b{display:block;font:650 19px/1.25 var(--fd);margin-bottom:4px}
+.mist span{color:var(--mute);font-size:15px}
+.srcs{columns:1;column-gap:40px;font-size:15px}
+@media(min-width:800px){.srcs{columns:2}}
+.srcs h4{break-after:avoid;margin:18px 0 8px;font-size:16px}
+.srcs ul{list-style:none;padding:0}
+.srcs li{break-inside:avoid;margin-bottom:8px;color:var(--mute)}
+footer{background:#000;color:#86868b;font-size:13px;padding:28px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb35c" stop-opacity=".75"/><stop offset=".6" stop-color="#ff6a3d" stop-opacity=".25"/><stop offset="1" stop-color="#ff6a3d" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#fff6dc"/><stop offset=".35" stop-color="#ffc061"/><stop offset=".75" stop-color="#ff6a3d"/><stop offset="1" stop-color="#e0342b"/></radialGradient>
+    <radialGradient id="orbOff" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#8e8e93"/><stop offset="1" stop-color="#3a3a3f"/></radialGradient>
+    <linearGradient id="table" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5a321b"/><stop offset=".35" stop-color="#2a170d"/><stop offset="1" stop-color="#120a06"/></linearGradient>
+    <linearGradient id="tableOff" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c2f38"/><stop offset="1" stop-color="#121318"/></linearGradient>
+    <linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#ff7a18"/><stop offset="1" stop-color="#ff2d55"/></linearGradient>
+    <symbol id="lampOn" viewBox="0 0 200 260">
+      <g class="orbglow"><circle cx="100" cy="95" r="98" fill="url(#halo)"/></g>
+      <rect x="-400" y="222" width="1000" height="420" fill="url(#table)"/><rect x="-400" y="222" width="1000" height="2" fill="#7a4a2c" opacity=".6"/>
+      <ellipse cx="122" cy="226" rx="52" ry="5" fill="#000" opacity=".45"/>
+      <rect x="96.5" y="136" width="7" height="76" rx="3.5" fill="#2b2b2e"/><rect x="96.5" y="136" width="2.5" height="76" rx="1.2" fill="#6b6b70"/>
+      <ellipse cx="100" cy="216" rx="38" ry="9" fill="#151517"/><ellipse cx="100" cy="212" rx="38" ry="8" fill="#3a3a3f"/><path d="M64 211a36 7 0 0 1 72 0" fill="none" stroke="#7c7c82" stroke-width="1.5"/>
+      <circle cx="100" cy="95" r="46" fill="url(#orb)"/>
+      <ellipse cx="85" cy="77" rx="14" ry="9" fill="#fff" opacity=".55"/>
+    </symbol>
+    <symbol id="lampOff" viewBox="0 0 200 260">
+      <rect x="-400" y="222" width="1000" height="420" fill="url(#tableOff)"/>
+      <ellipse cx="110" cy="226" rx="46" ry="4" fill="#000" opacity=".4"/>
+      <rect x="96.5" y="136" width="7" height="76" rx="3.5" fill="#2b2b2e"/>
+      <ellipse cx="100" cy="216" rx="38" ry="9" fill="#151517"/><ellipse cx="100" cy="212" rx="38" ry="8" fill="#3a3a3f"/>
+      <circle cx="100" cy="95" r="46" fill="url(#orbOff)"/>
+      <ellipse cx="85" cy="77" rx="12" ry="7" fill="#fff" opacity=".18"/>
+    </symbol>
+    <symbol id="hrt" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.8-9.2C.6 8.4 2.4 4.5 6.2 4.2c2.1-.2 3.9 1 4.8 2.6.9-1.6 2.7-2.8 4.8-2.6 3.8.3 5.6 4.2 4 7.6C19.5 16.4 12 21 12 21z"/></symbol>
+    <symbol id="cmt" viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.6c0 2.5 1.3 4.8 3.4 6.4L4.6 21.5l4.3-2.2c1 .3 2 .4 3.1.4 5.5 0 10-3.9 10-8.6S17.5 3 12 3z"/></symbol>
+    <symbol id="shr" viewBox="0 0 24 24"><path d="M14 4l8 7.5-8 7.5v-4.6C8.5 14.4 5 16.2 2 20.5 3 14 6.5 9.4 14 8.6V4z"/></symbol>
+  </defs>
+</svg>
+
+<nav class="nav" aria-label="Sections">
+  <div class="in">
+    <a class="brand" href="#top">Playbook</a>
+    <div class="scroll" id="navS">
+      <a href="#short">Short version</a>
+      <a href="#market">Market</a>
+      <a href="#model">Model</a>
+      <a href="#product">Product</a>
+      <a href="#desire">Desire</a>
+      <a href="#ads">Ad anatomy</a>
+      <a href="#hooks">Hooks</a>
+      <a href="#formats">Formats</a>
+      <a href="#testing">Testing</a>
+      <a href="#money">Money</a>
+      <a href="#store">Store</a>
+      <a href="#after">After the sale</a>
+      <a href="#rules">Rules</a>
+      <a href="#plan">30-day plan</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <p class="ey up">E-commerce field guide · December 2026</p>
+      <h1 class="up d1">Make them say, “I need that.”</h1>
+      <p class="lede up d2">Everything I learned researching dropshipping, scroll-stopping ads and stores that convert. <b>The psychology, the numbers, the playbook and the rules</b>, in one place, for someone starting from zero.</p>
+      <div class="btns up d3"><a class="btn" href="#short">Read the short version</a><a class="btn ghost" href="#money">Run the profit simulator</a></div>
+      <p class="meta up d4">Compiled from platform documentation, regulators, academic studies and industry benchmarks. Every number carries its source.</p>
+    </div>
+    <div class="up d2">
+      <div class="stage" aria-label="Illustration: a phone showing a vertical video ad for a glowing lamp, with likes floating up and an order notification">
+        <div class="halo"></div>
+        <div class="phone">
+          <div class="scr">
+            <div class="room"></div>
+            <svg class="lamp" viewBox="0 0 200 260" aria-hidden="true"><use href="#lampOn"/></svg>
+            <div class="cap"><span>I didn’t know I needed this until I turned it on…</span></div>
+            <div class="rail">
+              <div class="lk"><svg><use href="#hrt"/></svg>48.2K</div>
+              <div><svg><use href="#cmt"/></svg>1,204</div>
+              <div><svg><use href="#shr"/></svg>3,911</div>
+            </div>
+            <div class="hearts"><svg viewBox="0 0 24 24"><use href="#hrt"/></svg><svg viewBox="0 0 24 24"><use href="#hrt"/></svg><svg viewBox="0 0 24 24"><use href="#hrt"/></svg><svg viewBox="0 0 24 24"><use href="#hrt"/></svg></div>
+            <div class="foot"><b>@lumenhaus</b> <span class="sp2">· Sponsored</span><p>Golden hour, any hour. One tap.</p><button class="shop" tabindex="-1">Shop now</button></div>
+            <div class="prog"><i></i></div>
+          </div>
+          <div class="island"></div>
+        </div>
+        <div class="chip c1"><small>3-second hook rate</small><b>31%</b></div>
+        <div class="chip c2">Added to cart ✓</div>
+        <div class="chip c3"><small>New order</small>$49.00 · 2 items</div>
+      </div>
+      <p class="illus">Illustration with a fictional brand and sample numbers.</p>
+    </div>
+  </div>
+</header>
+
+<!-- SHORT VERSION -->
+<section class="band" id="short">
+  <div class="wrap">
+    <p class="ey rv">The short version</p>
+    <h2 class="rv">Desire is found, not created. Then a fast, honest store closes the sale.</h2>
+    <p class="lede rv">If you remember six things, remember these. <b>Each one is unpacked, with sources, further down.</b></p>
+    <div class="g3">
+      <div class="card take lift rv"><span class="k">Channel</span><h3>Sell what people already want.</h3><p>Copy can’t create desire; it can only aim a desire that already exists at your product. That was Eugene Schwartz’s core rule in <i>Breakthrough Advertising</i> (1966), and it still holds. Pick products whose payoff is visible in five seconds.</p></div>
+      <div class="card take lift rv d1"><span class="k">Diversity</span><h3>Your creative is your targeting.</h3><p>Meta’s Andromeda-era delivery uses the ad itself to find buyers, and practitioners report that near-identical ads get treated as one. Make 3–5 truly different concepts, not 20 recolours of one video.</p></div>
+      <div class="card take lift rv d2"><span class="k">3 seconds</span><h3>Win the opening or nothing else matters.</h3><p>TikTok advises putting your proposition in the first 3 seconds, and reports that over 63% of its highest-CTR videos show the key message or product in that window.</p></div>
+      <div class="card take lift rv"><span class="k">1 ÷ margin</span><h3>Know your break-even before you spend.</h3><p>Break-even ROAS = 1 ÷ contribution margin. At a 30% margin you need 3.3× return on ad spend just to stand still. Most beginners lose money because they never do this sum.</p></div>
+      <div class="card take lift rv d1"><span class="k">Fast + trusted</span><h3>Speed and proof convert.</h3><p>A 0.1-second faster mobile site lifted retail conversions 8.4% (Deloitte for Google). A product with five reviews is about 270% more likely to be bought than one with none (Spiegel Research Center).</p></div>
+      <div class="card take lift rv d2"><span class="k">Landed cost</span><h3>The cheap China-to-door model got harder.</h3><p>The US ended duty-free de minimis imports for every country on 29 August 2025. Cheap, low-value items now carry duties. Favour higher-value products, US/EU stock and pricing on landed cost.</p></div>
+    </div>
+    <div class="todo rv">
+      <div><b>This week</b>Score 20 product ideas with the scorecard below and order samples of the top three.</div>
+      <div><b>Before your first ad</b>Run your numbers in the profit simulator. Write your break-even ROAS on a sticky note.</div>
+      <div><b>At launch</b>Film 3–5 genuinely different concepts per product, each with 2–3 different first-3-second hooks.</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET -->
+<section class="band dark" id="market">
+  <div class="wrap">
+    <p class="ey rv">The market in 2026</p>
+    <h2 class="rv">Bigger, more mobile, and no longer duty-free.</h2>
+    <p class="lede rv">Shopping has moved to phones and social feeds. <b>At the same time, the import loophole that powered cheap dropshipping has closed.</b></p>
+    <div class="stats">
+      <div class="stat rv"><span class="n" data-n="56.4" data-d="1" data-s="%">56.4%</span><p><b>of US online holiday sales in 2025 happened on phones</b>, up from 54.5% in 2024. Design for thumbs first.<span class="src">Adobe Digital Insights, Jan 2026</span></p></div>
+      <div class="stat rv d1"><span class="n" data-n="11.8" data-d="1" data-p="$" data-s="B">$11.8B</span><p><b>TikTok Shop US sales in the first half of 2026</b>, roughly double a year earlier. Social commerce is a real channel now.<span class="src">Momentum Works estimate, via eMarketer</span></p></div>
+      <div class="stat rv d2"><span class="n" data-n="0" data-p="$">$0</span><p><b>The US duty-free allowance today.</b> The $800 de minimis rule ended for China and Hong Kong on 2 May 2025 and for every country on 29 August 2025.<span class="src">CBP actions; summarised by Practical Ecommerce</span></p></div>
+      <div class="stat rv d3"><span class="n">10–20%</span><p><b>A realistic net margin</b> after product, shipping, fees, refunds and ads. Beginners often run under 15%, or negative.<span class="src">About; industry estimates (Printful, TrueProfit)</span></p></div>
+    </div>
+    <div class="tl rv">
+      <div><b>2 May 2025</b>De minimis ends for China and Hong Kong parcels.</div>
+      <div><b>29 Aug 2025</b>Duty-free de minimis suspended for every country.</div>
+      <div><b>Holiday 2025</b>Phones pass 56% of US online holiday spending.</div>
+      <div><b>April 2026</b>Visa’s merchant dispute threshold tightens to 1.5%.</div>
+      <div><b>H1 2026</b>TikTok Shop US roughly doubles year on year.</div>
+    </div>
+    <div class="sp"></div>
+    <div class="g3">
+      <div class="card rv"><h3>Who lost</h3><p>Ultra-cheap impulse items shipped one by one from overseas. Duties, fees and slower clearance wipe out a $5 margin on a $19.99 gadget.</p></div>
+      <div class="card rv d1"><h3>Who gained</h3><p>Branded products priced around $45 and up, sellers with US or EU stock, and anyone who prices on <b>landed cost</b>: product + freight + duties + fees.</p><span class="src">Analysis: Branvas, Practical Ecommerce (about)</span></div>
+      <div class="card rv d2"><h3>What to do</h3><p>Ask suppliers for <b>Delivered Duty Paid (DDP)</b> shipping, keep fast sellers in a US/EU warehouse, and re-check tariff rules before every new product. They keep changing.</p></div>
+    </div>
+    <p class="small rv" style="margin-top:24px">On failure rates: no rigorous study exists. The widely quoted 80–90% figure counts abandoned weekend stores. Treat it like any small business: most first products fail; the repeatable system is the asset.</p>
+  </div>
+</section>
+
+<!-- MODEL -->
+<section class="band" id="model">
+  <div class="wrap">
+    <p class="ey rv">The business model</p>
+    <h2 class="rv">You own the customer. Someone else owns the warehouse.</h2>
+    <p class="lede rv">Dropshipping means you sell first and buy second. <b>That makes it cheap to test, but the margin lives entirely in your marketing.</b></p>
+    <div class="flow rv" aria-label="Order flow">
+      <div class="node"><span class="who">Customer</span><h4>Sees your ad, buys</h4><p>Pays you the retail price, say $49.</p></div>
+      <div class="lnk" aria-hidden="true"><i></i></div>
+      <div class="node"><span class="who">You</span><h4>Your store</h4><p>Collects payment. You own the ad, page, brand, email list and support.</p></div>
+      <div class="lnk" aria-hidden="true"><i></i></div>
+      <div class="node"><span class="who">Supplier</span><h4>Gets your order</h4><p>You pay product + shipping + duties, often automatically through an app.</p></div>
+      <div class="lnk" aria-hidden="true"><i></i></div>
+      <div class="node"><span class="who">Doorstep</span><h4>Ships direct</h4><p>Supplier ships with your tracking. Refunds and complaints are still yours.</p></div>
+    </div>
+    <div class="g3">
+      <div class="card lift rv"><h3>One-product store</h3><p>Everything points at one hero product. Fastest to build and test, highest focus on conversion. Weak at repeat purchases.</p><p class="small">Best for: testing a single “wow” product fast.</p></div>
+      <div class="card lift rv d1"><h3>Niche store</h3><p>5–30 products for one audience: dog owners, home bakers, cyclists. Cross-sells raise order value; email gets more valuable.</p><p class="small">Best for: a passionate audience with many problems.</p></div>
+      <div class="card lift rv d2"><h3>Brand</h3><p>Your name, packaging and stock in a third-party warehouse. Slower and costlier, but higher margins, faster delivery and something you can sell later.</p><p class="small">Best for: a validated winner.</p></div>
+    </div>
+    <div class="sp"></div>
+    <h3 class="rv">The path most successful stores take</h3>
+    <div class="steps row rv">
+      <div class="step"><b>Test</b><span>Dropship 2–5 products. Learn which angle sells.</span><div class="bar"><i style="width:25%"></i></div></div>
+      <div class="step"><b>Validate</b><span>Consistent profitable sales for 2–4 weeks, not one lucky day.</span><div class="bar"><i style="width:50%"></i></div></div>
+      <div class="step"><b>Stock</b><span>Bulk order the winner to a US/EU warehouse. Delivery drops to days.</span><div class="bar"><i style="width:75%"></i></div></div>
+      <div class="step"><b>Brand</b><span>Custom packaging, improved product, your own photos and creators.</span><div class="bar"><i style="width:100%"></i></div></div>
+    </div>
+    <div class="sp"></div>
+    <h3 class="rv">Where products come from</h3>
+    <div class="tbl rv">
+      <table class="stack">
+        <thead><tr><th>Source</th><th>Best for</th><th>Watch out for</th></tr></thead>
+        <tbody>
+          <tr><td><b>AliExpress (via DSers)</b></td><td>The widest catalogue and the cheapest tests.</td><td>Slow shipping, uneven quality, and duties now apply to every US parcel.</td></tr>
+          <tr><td><b>CJdropshipping</b></td><td>Sourcing agent with some US warehouses, custom packaging, product sourcing on request.</td><td>Delivery times vary by route; confirm with sample orders.</td></tr>
+          <tr><td><b>Zendrop, AutoDS</b></td><td>Automation: order syncing, tracking, branding (Zendrop) and multi-supplier management (AutoDS).</td><td>Monthly subscriptions eat thin early margins.</td></tr>
+          <tr><td><b>Spocket</b></td><td>US and EU suppliers; reviewers report 2–4 day shipping.</td><td>Higher product cost, so less room for ad spend.</td></tr>
+          <tr><td><b>Private agent / 1688 / Alibaba</b></td><td>Best unit prices once you have volume.</td><td>Needs minimum orders, trust and quality control.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small rv" style="margin-top:14px">Always order samples. They tell you the real quality and delivery time, and they become your ad footage.</p>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section class="band alt" id="product">
+  <div class="wrap">
+    <p class="ey rv">Finding a product</p>
+    <h2 class="rv">The payoff must be visible in five seconds.</h2>
+    <p class="lede rv">A good product does half the selling. <b>If you can’t show why it’s amazing in a silent five-second clip, the ad will struggle.</b></p>
+    <div class="scoreW">
+      <div class="card rv">
+        <div class="ringW">
+          <div class="ring" aria-hidden="true"><svg viewBox="0 0 120 120"><circle class="trk" cx="60" cy="60" r="52"/><circle class="arc" id="ringArc" cx="60" cy="60" r="52"/></svg><div class="num"><div><span id="scoreN">0</span><small>of 100</small></div></div></div>
+          <p id="scoreV" aria-live="polite">Tick everything that’s true about your product idea.</p>
+        </div>
+        <ul class="crit" id="crit"></ul>
+        <p class="small" style="margin-top:14px">Weights are my synthesis of common criteria across product research guides; treat the score as a filter, not a guarantee. Your ticks stay in this browser.</p>
+      </div>
+      <div class="rs">
+        <h3 class="rv">Where to look, free first</h3>
+        <div class="step rv"><b>TikTok Creative Center</b><span>TikTok’s free library of top ads, trending products and hashtags. Study the first three seconds of the top performers in your niche.</span></div>
+        <div class="step rv"><b>Meta Ad Library</b><span>Search a product keyword, filter to active ads. Ads running 25–30+ days usually mean someone is profitable. Fewer than about 10 stores scaling it means it isn’t saturated yet.</span></div>
+        <div class="step rv"><b>TikTok Shop data (Kalodata, FastMoss)</b><span>Paid tools with sales estimates by product and creator. Label their revenue figures as estimates.</span></div>
+        <div class="step rv"><b>Amazon and Reddit reviews</b><span>Read the 2- and 3-star reviews of similar products. You’ll find the complaint your angle can fix, and the exact words customers use, which become your ad copy.</span></div>
+        <div class="step rv"><b>Google Trends</b><span>Check seasonality before you commit. A product that peaks in December is a bad October test.</span></div>
+        <p class="small rv">Ad activity proves demand, not profit. Always run the margin sum before testing.<span class="src">Sources: Shopify, TrendTrack, Brandsearch, EchoTik (about)</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESIRE -->
+<section class="band" id="desire">
+  <div class="wrap">
+    <p class="ey rv">The psychology of “I need that”</p>
+    <h2 class="rv">You don’t create desire. You find it and point it at your product.</h2>
+    <p class="lede rv">Schwartz’s framework: match the ad to how much your audience already knows. <b>Tap a level to see what the ad has to do.</b></p>
+    <div class="lad rv" id="lad" role="tablist" aria-label="Levels of awareness"></div>
+    <div class="ladP" id="ladP" role="tabpanel" aria-live="polite"></div>
+    <p class="src rv">Framework: Eugene Schwartz, Breakthrough Advertising (1966). Example lines are my own templates.</p>
+    <div class="sp"></div>
+    <h3 class="rv">Eight triggers behind the “I need that” feeling</h3>
+    <div class="g4" id="trig"></div>
+    <div class="call rv">
+      <h3>The line you don’t cross</h3>
+      <p>Real urgency sells; fake urgency is deception. The FTC lists baseless countdown timers, fake “only 3 left” stock claims and invented “27 people viewing” counters as dark patterns. The Dutch regulator found timers that simply restarted at zero. Use deadlines and stock limits only when they’re true.</p>
+      <span class="src">FTC, Bringing Dark Patterns to Light (2022); ACM (Netherlands)</span>
+    </div>
+  </div>
+</section>
+
+<!-- AD ANATOMY -->
+<section class="band dark" id="ads">
+  <div class="wrap">
+    <p class="ey rv">Anatomy of a scroll-stopping ad</p>
+    <h2 class="rv">Thirty seconds. Five jobs. Zero wasted frames.</h2>
+    <p class="lede rv">The structure behind most winning product videos. <b>Scroll through it second by second.</b></p>
+    <div class="anat">
+      <div class="ph" aria-hidden="true">
+        <div class="phone">
+          <div class="scr" id="aScr">
+            <div class="sc s0 on" data-i="0"><div class="room"></div><svg class="lamp" viewBox="0 0 200 260"><use href="#lampOn"/></svg><div class="tc">0:00–0:03</div><div class="cap"><span>I didn’t know I needed this until I turned it on…</span></div></div>
+            <div class="sc s1" data-i="1"><div class="room"></div><svg class="lamp" viewBox="0 0 200 260"><use href="#lampOff"/></svg><div class="tc">0:03–0:08</div><div class="cap"><span>My bedroom felt like an office every night</span></div></div>
+            <div class="sc s2" data-i="2"><div class="room"></div><svg class="rays" viewBox="0 0 200 200"><g stroke="#ffd29a" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M100 18v18M100 164v18M18 100h18M164 100h18M42 42l13 13M145 145l13 13M42 158l13-13M145 55l13-13"/></g></svg><svg class="lamp" viewBox="0 0 200 260"><use href="#lampOn"/></svg><div class="tc">0:08–0:18</div><div class="cap"><span>One tap. 16 colours. Warm, not harsh.</span></div></div>
+            <div class="sc s3" data-i="3"><div class="room"></div><div class="tc">0:18–0:25</div><div class="cap"><span>Real buyers, real rooms</span></div><div class="rev"><div><span class="st">★★★★★</span><i></i><i></i><small>Verified buyer review goes here</small></div><div><span class="st">★★★★★</span><i></i><i></i><small>Customer photo or video reaction</small></div><div><span class="st">★★★★☆</span><i></i><i></i><small>An honest 4-star builds trust</small></div></div></div>
+            <div class="sc s4" data-i="4"><div class="room"></div><svg class="lamp" viewBox="0 0 200 260" style="top:14%;width:60%"><use href="#lampOn"/></svg><div class="tc">0:25–0:30</div><div class="cap"><span>Two for the bedroom and living room</span></div><div class="offer"><b>2 for $79</b><s>$98</s> · 30-day returns<br><span style="display:inline-block;margin-top:8px;background:#111;color:#fff;border-radius:8px;padding:6px 14px;font-weight:700">Shop now</span></div></div>
+          </div>
+          <div class="island"></div>
+        </div>
+      </div>
+      <div class="beats">
+        <article class="beat" data-i="0"><div class="mini"></div><p class="t">0:00–0:03 · Hook</p><h3>Interrupt the scroll and make a promise.</h3><p class="mute">The thumb decides in under a second. Lead with the most visually surprising moment, not your logo or a slow intro. Put the product or its result on screen immediately.</p><ul><li><b>Visual hook:</b> the product mid-action, a before/after split, an unexpected motion.</li><li><b>Text hook:</b> a few big words on screen, readable with sound off.</li><li><b>Audio hook:</b> a voice that sounds like a friend, not an announcer.</li></ul></article>
+        <article class="beat" data-i="1"><div class="mini"></div><p class="t">0:03–0:08 · Problem</p><h3>Name the pain they already feel.</h3><p class="mute">Show the frustration in a setting they recognise: the messy car, the harsh light, the dog pulling. Be specific. Specific pain makes people think “that’s me.”</p><ul><li>Use the exact words from customer reviews.</li><li>Agitate briefly. One beat of “and it costs you this,” then move on.</li></ul></article>
+        <article class="beat" data-i="2"><div class="mini"></div><p class="t">0:08–0:18 · Demo</p><h3>Show the mechanism working.</h3><p class="mute">This is where desire peaks. Real hands, a real room, one continuous take if you can. Explain why it works when other fixes don’t: your unique mechanism.</p><ul><li><b>Sound on:</b> TikTok says its content is best with sound on; the click, pour or snap sells.</li><li><b>Close-ups</b> of the satisfying moment, then a wide shot of the result.</li></ul></article>
+        <article class="beat" data-i="3"><div class="mini"></div><p class="t">0:18–0:25 · Proof</p><h3>Make it believable.</h3><p class="mute">Reviews, reactions, a side-by-side test, numbers you can back up. Use only real reviews and customer content you have permission to use.</p><ul><li>An honest 4-star often builds more trust than a wall of 5s.</li><li>Show other people using it: social proof.</li></ul></article>
+        <article class="beat" data-i="4"><div class="mini"></div><p class="t">0:25–0:30 · Offer</p><h3>Give them a reason to tap now.</h3><p class="mute">A clear offer and one action. Bundles, a free-shipping threshold or a guarantee lower the risk. A deadline only if it’s real.</p><ul><li>Say the call to action out loud and on screen: “Tap Shop now.”</li><li>Match the landing page to the ad: same product, same offer, same promise.</li></ul></article>
+      </div>
+    </div>
+    <div class="rules rv">
+      <div><b>Vertical 9:16, full screen</b><span>Built for the feed, with key text away from the edges where buttons sit.</span></div>
+      <div><b>Looks native, not like an ad</b><span>TikTok: ads that look and feel like native content (fun, spontaneous, human) perform best.</span></div>
+      <div><b>One idea per ad</b><span>One product, one pain, one promise. A second idea halves the impact of the first.</span></div>
+      <div><b>Captions always</b><span>Many people watch muted. Burn in captions or text overlays.</span></div>
+      <div><b>Real people, real places</b><span>Phone-shot user-generated content usually beats glossy studio work on social.</span></div>
+      <div><b>Short as the story allows</b><span>Cut every second that doesn’t hook, show, prove or offer.</span></div>
+    </div>
+    <p class="src rv">Sources: TikTok Ads creative best practices; TikTok Auction Ads Creative Tips; Shopify on UGC ads. The lamp ad is fictional.</p>
+  </div>
+</section>
+
+<!-- HOOKS -->
+<section class="band" id="hooks">
+  <div class="wrap">
+    <p class="ey rv">Hook library</p>
+    <h2 class="rv">Twenty-five openings that stop thumbs.</h2>
+    <p class="lede rv">Fill in the blanks with your product and your customers’ own words. <b>Test 2–3 different hooks on the same body video.</b></p>
+    <div class="chips rv" id="hchips" role="group" aria-label="Filter hooks"></div>
+    <div class="hooks" id="hlist"></div>
+    <p class="src">Templates compiled from common patterns in UGC ad guides (Motion, InfluencerMarketingHub, Shopify). Never imply results you can’t prove.</p>
+  </div>
+</section>
+
+<!-- FORMATS -->
+<section class="band alt" id="formats">
+  <div class="wrap">
+    <p class="ey rv">Ad formats</p>
+    <h2 class="rv">Different formats reach different people.</h2>
+    <p class="lede rv">Under Andromeda, variety is reach. <b>Rotate across formats, not just hooks.</b> Swipe or use the arrows.</p>
+    <div class="car rv" id="car" tabindex="0" aria-label="Ad formats carousel"></div>
+    <div class="carN"><button id="cPrev" aria-label="Previous formats">‹</button><button id="cNext" aria-label="Next formats">›</button></div>
+    <div class="sp"></div>
+    <h3 class="rv">Three scripts to copy</h3>
+    <div class="g3">
+      <div class="code rv"><div class="hd"><b>Problem, agitate, solve (30s)</b><button class="cp" data-copy="s1">Copy</button></div><pre id="s1">0–3s   HOOK     [Problem at its worst]
+               Text: "If you ___, watch this."
+3–8s   AGITATE  "I tried ___ and ___.
+               Nothing worked, and it cost me ___."
+8–18s  SOLVE    "Then I found [product].
+               It ___ because ___."  (the mechanism)
+               [Demo: close-up, real hands]
+18–25s PROOF    [Result on camera]
+               + a real review on screen
+25–30s OFFER    "Tap Shop now. 30-day returns."</pre></div>
+      <div class="code rv d1"><div class="hd"><b>“I found it” UGC (25s)</b><button class="cp" data-copy="s2">Copy</button></div><pre id="s2">HOOK      "Okay, I need to talk about this ___."
+STORY     "I've had ___ for years.
+           I was about to ___."
+DISCOVERY "A friend sent me this and
+           honestly, I didn't believe it."
+DEMO      "Watch. You just ___."
+           [one continuous take]
+TWIST     "The part I didn't expect: ___."
+CTA       "Link's right there.
+           Get the two-pack, trust me."</pre></div>
+      <div class="code rv d2"><div class="hd"><b>Us vs them (20s)</b><button class="cp" data-copy="s3">Copy</button></div><pre id="s3">HOOK     Split screen:
+         "$[X] [usual fix] vs $[Y] [product]"
+TEST 1   Same task, same conditions.
+         Show the difference.
+TEST 2   The detail people care about:
+         time, mess, comfort, noise.
+VERDICT  "Only one of these is still
+         in my house."
+CTA      "Shop now. Free shipping over $__."</pre></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTING -->
+<section class="band" id="testing">
+  <div class="wrap">
+    <p class="ey rv">Testing and scaling</p>
+    <h2 class="rv">Creative is the new targeting.</h2>
+    <p class="lede rv">Meta’s Andromeda ad-retrieval system (rolled out through 2025) picks who sees an ad largely from the ad itself. <b>Broad targeting plus genuinely different creative is the current playbook.</b></p>
+    <div class="g3">
+      <div class="card lift rv"><h3>Diversity beats volume</h3><p>Practitioners report that five product shots with slightly different copy count as one ad to Meta, and some accounts now show a creative-diversity rating. Change the person, setting, angle and format, not just the colour of the text.</p><span class="src">Jon Loomer, AdExchanger, The Drum (commentary, not Meta docs)</span></div>
+      <div class="card lift rv d1"><h3>Simple structure</h3><p>A small testing campaign with many new concepts, and one consolidated scaling campaign (Advantage+ sales, broad audience) that only gets proven winners. Don’t run so many campaigns they bid against each other.</p></div>
+      <div class="card lift rv d2"><h3>Scale in steps</h3><p>Raise budgets about 20–30% at a time. Big jumps can push a campaign back into Meta’s learning phase. Feed winners new hooks on the same body to extend their life.</p><span class="src">Agency guidance (about); check Meta Business Help Center</span></div>
+    </div>
+    <div class="sp"></div>
+    <h3 class="rv">What 1,000 impressions buys at average benchmarks</h3>
+    <div class="fun rv" id="fun">
+      <div class="fr"><div class="lb"><b>Impressions</b><span>CPM about $15</span></div><div class="tr"><i style="width:100%"></i></div><div class="v">1,000<small>costs ≈ $15</small></div></div>
+      <div class="fr"><div class="lb"><b>Watch 3 seconds</b><span>Hook rate ≈ 25%</span></div><div class="tr"><i style="width:25%"></i></div><div class="v">≈ 254<small>stopped scrolling</small></div></div>
+      <div class="fr"><div class="lb"><b>Click</b><span>CTR ≈ 2.4%</span></div><div class="tr"><i style="width:2.4%"></i></div><div class="v">≈ 24<small>visit your store</small></div></div>
+      <div class="fr"><div class="lb"><b>Buy</b><span>Conversion ≈ 1.5%</span></div><div class="tr"><i style="width:.6%"></i></div><div class="v">≈ 0.36<small>orders → ≈ $42 each</small></div></div>
+    </div>
+    <p class="small rv">That’s the point: at merely average numbers, each order costs about $42 in ads, so a $49 product loses money. Profit comes from above-average creative (CTR), pages (conversion) and order value (bundles).<span class="src">CPM $15.06, CTR 2.39%, CVR 1.53%: Triple Whale, 40,000+ brands, Aug 2025–Jul 2026. Hook rate 25.4%: Billo, 88,329 Meta ads, H1 2026. Vendor benchmarks; CTR definitions vary.</span></p>
+    <div class="sp"></div>
+    <h3 class="rv">Read the numbers, fix the right thing</h3>
+    <div class="tbl rv">
+      <table class="stack">
+        <thead><tr><th>Symptom</th><th>What it means</th><th>Fix</th></tr></thead>
+        <tbody>
+          <tr><td><b>Hook rate under ~25%</b></td><td>The first 3 seconds don’t stop thumbs.</td><td>Keep the body, test 3 new openings: a new visual, a new line, a new face.</td></tr>
+          <tr><td><b>Good hook, people drop by 10s</b></td><td>The middle is slow or confusing.</td><td>Get to the demo faster; cut setup; add proof sooner.</td></tr>
+          <tr><td><b>Good CTR, few sales</b></td><td>The page breaks the ad’s promise, or it’s slow, or the price surprises.</td><td>Match page to ad, speed up, show total cost early, add reviews.</td></tr>
+          <tr><td><b>Sales, but no profit</b></td><td>Order value or margin too low for your CPA.</td><td>Bundles, quantity breaks, upsells; renegotiate product cost.</td></tr>
+          <tr><td><b>Winner fades after a week</b></td><td>Creative fatigue: the audience has seen it.</td><td>New hooks on the same body, then a new concept in a new format.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="struct rv">
+      <div class="card"><h4>Kill</h4><p class="small">An ad that has spent about 1.5–2× your break-even cost per purchase with no sale. (A common rule of thumb.)</p></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="card"><h4>Keep</h4><p class="small">Profitable for several days in testing. Iterate it: new hooks, new creators, same core message.</p></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="card"><h4>Scale</h4><p class="small">Move into the scaling campaign; raise budget in 20–30% steps while it holds above break-even.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MONEY -->
+<section class="band alt" id="money">
+  <div class="wrap">
+    <p class="ey rv">The money</p>
+    <h2 class="rv">Know your break-even before you spend a dollar.</h2>
+    <p class="lede rv">Contribution margin is what’s left of each sale after every cost except ads. <b>Break-even ROAS = 1 ÷ contribution margin.</b> Move the sliders.</p>
+    <div class="sim">
+      <div class="card rv">
+        <div class="presets" role="group" aria-label="Presets">
+          <button class="pill" data-pre="0" aria-pressed="true">Market average</button>
+          <button class="pill" data-pre="1" aria-pressed="false">Bundle + strong creative</button>
+          <button class="pill" data-pre="2" aria-pressed="false">Cheap gadget, with duties</button>
+        </div>
+        <div class="ctl" id="ctl">
+          <div class="grp">Per order</div>
+          <label for="sp">Selling price (order value)<output id="o-sp"></output><input type="range" id="sp" min="10" max="200" step="1"></label>
+          <label for="sc">Product cost<output id="o-sc"></output><input type="range" id="sc" min="1" max="120" step="0.5"></label>
+          <label for="ss">Shipping, duties and fees to you<output id="o-ss"></output><input type="range" id="ss" min="0" max="40" step="0.5"></label>
+          <label for="sr">Refunds and chargebacks<output id="o-sr"></output><input type="range" id="sr" min="0" max="20" step="0.5"></label>
+          <div class="grp">Ads and store</div>
+          <label for="sm">CPM (cost per 1,000 impressions)<output id="o-sm"></output><input type="range" id="sm" min="4" max="40" step="0.5"></label>
+          <label for="st">Click-through rate<output id="o-st"></output><input type="range" id="st" min="0.3" max="6" step="0.1"></label>
+          <label for="sv">Store conversion rate<output id="o-sv"></output><input type="range" id="sv" min="0.3" max="8" step="0.1"></label>
+        </div>
+        <p class="small" style="margin-top:12px">Payment fees use Shopify Payments’ US online rate, 2.9% + 30¢. Presets are sample figures; your inputs stay in this browser.</p>
+      </div>
+      <div class="card res rv d1" aria-live="polite">
+        <p id="verdict"></p>
+        <p class="small" id="vsub"></p>
+        <div class="kp">
+          <div><span>Break-even ROAS</span><b id="k-be"></b></div>
+          <div><span>Your ROAS</span><b id="k-roas"></b></div>
+          <div><span>Ad cost per order</span><b id="k-cpa"></b></div>
+          <div><span>Profit per $1,000 of ads</span><b id="k-p1k"></b></div>
+        </div>
+        <h4>Where each order’s money goes</h4>
+        <div class="wf" id="wf"></div>
+        <h4>Break-even ROAS by contribution margin</h4>
+        <div class="ber" id="ber"></div>
+      </div>
+    </div>
+    <p class="src rv">Formula: Shopify and Triple Whale break-even ROAS guides. Don’t use gross margin: it skips shipping and fees, and understates the ROAS you need.</p>
+  </div>
+</section>
+
+<!-- STORE -->
+<section class="band" id="store">
+  <div class="wrap">
+    <p class="ey rv">The website</p>
+    <h2 class="rv">One idea per screen. Nothing between desire and checkout.</h2>
+    <p class="lede rv">Apple’s product pages are the gold standard for a reason. <b>Steal the principles, not the look.</b></p>
+    <div class="g3">
+      <div class="card lift rv"><h3>The product is the hero</h3><p>Huge, clean visuals. The first screen shows the product doing its thing, with a headline about the outcome.</p></div>
+      <div class="card lift rv d1"><h3>One idea per screen</h3><p>If you can’t sum up a section in one sentence, split it. Each scroll reveals one benefit.</p></div>
+      <div class="card lift rv d2"><h3>Big outcome, small specs</h3><p>Headlines promise the result. Specs, sizes and materials sit below for the people who look.</p></div>
+      <div class="card lift rv"><h3>Motion that explains</h3><p>Loops and GIFs show the mechanism. Animation is there to demonstrate, never just to decorate.</p></div>
+      <div class="card lift rv d1"><h3>One accent colour</h3><p>Reserve one colour for buying actions. Everything else is calm, neutral and spacious.</p></div>
+      <div class="card lift rv d2"><h3>Speed is design</h3><p>A beautiful page that loads slowly loses to a plain fast one. Phones first: that’s where most sales happen.</p></div>
+    </div>
+    <div class="sp"></div>
+    <h3 class="rv">Anatomy of a product page that converts</h3>
+    <p class="mute rv">Tap any part of the page to see why it’s there.</p>
+    <div class="anaW">
+      <div class="wire rv" id="wire">
+        <button class="blk wb-bar" data-k="bar"><span class="lab">Bar</span>Free shipping over $60 · 30-day returns</button>
+        <button class="blk wb-gal" data-k="gal"><span class="lab">Gallery</span><span class="dots"><i></i><i></i><i></i><i></i></span></button>
+        <button class="blk" data-k="rate"><span class="lab">Proof</span><span class="stars">★★★★★</span> 4.6 · 1,284 reviews</button>
+        <button class="blk wb-t" data-k="title"><span class="lab">Headline</span>Golden hour in any room</button>
+        <button class="blk wb-p" data-k="price"><span class="lab">Price</span><b>$49</b><s>$64</s><em>Save $15</em></button>
+        <button class="blk" data-k="qty"><span class="lab">Bundles</span>Choose your set<span class="qty"><span>1 lamp<br>$49</span><span class="sel">2 lamps<br>$79</span><span>3 lamps<br>$105</span></span></button>
+        <button class="blk atc" data-k="atc"><span class="lab">Buy</span>Add to cart · Shop Pay · Apple Pay</button>
+        <button class="blk" data-k="trust"><span class="lab">Trust</span>Arrives Dec 18–23 · 30-day money-back guarantee<span class="ln s"></span></button>
+        <button class="blk" data-k="bul"><span class="lab">Benefits</span>✓ Warm light that relaxes<br>✓ 16 colours, one tap<br>✓ USB-C, no install</button>
+        <button class="blk" data-k="how"><span class="lab">How</span>How it works<span class="ln"></span><span class="ln s"></span></button>
+        <button class="blk" data-k="vs"><span class="lab">Compare</span>Lumen vs a regular lamp<span class="ln"></span><span class="ln s"></span></button>
+        <button class="blk" data-k="rev"><span class="lab">Reviews</span>Photo reviews<span class="ln"></span><span class="ln"></span><span class="ln s"></span></button>
+        <button class="blk" data-k="faq"><span class="lab">FAQ</span>Questions people ask<span class="ln"></span><span class="ln s"></span></button>
+      </div>
+      <div class="anaR" id="anaR"><div class="card anaD" id="anaD" aria-live="polite"></div><p class="small" style="margin-top:10px">Sample page for a fictional product; numbers shown are examples.</p></div>
+    </div>
+    <div class="sp"></div>
+    <div class="g2">
+      <div class="card rv">
+        <h3>Speed sells</h3>
+        <div class="stats" style="margin-top:8px;grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="stat"><span class="n" style="font-size:clamp(32px,4.2vw,60px)" data-n="8.4" data-d="1" data-p="+" data-s="%">+8.4%</span><p>retail conversions from a 0.1s faster mobile site.<span class="src">Deloitte for Google, 37 brands, 2020</span></p></div>
+          <div class="stat"><span class="n" style="font-size:clamp(32px,4.2vw,60px)" data-n="32" data-p="+" data-s="%">+32%</span><p>higher chance of a bounce as load time goes from 1s to 3s.<span class="src">Google/SOASTA, 2017</span></p></div>
+        </div>
+        <p style="margin-top:18px">Aim for Google’s “good” Core Web Vitals: largest content painted within <b>2.5s</b>, response to taps within <b>200ms</b>, layout shift under <b>0.1</b>. Compress images to WebP, lazy-load below the fold, give videos a poster image, and remove every app you don’t truly need: each one adds scripts.</p>
+        <span class="src">Thresholds: web.dev Core Web Vitals</span>
+      </div>
+      <div class="card rv d1">
+        <h3>Trust closes</h3>
+        <div class="stats" style="margin-top:8px;grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="stat"><span class="n" style="font-size:clamp(32px,4.2vw,60px)" data-n="270" data-p="+" data-s="%">+270%</span><p>purchase likelihood with 5 reviews vs none. Gains flatten after the first five.<span class="src">Spiegel Research Center, 2017</span></p></div>
+          <div class="stat"><span class="n" style="font-size:clamp(32px,4.2vw,60px)" data-n="70.22" data-d="2" data-s="%">70.22%</span><p>of online carts are abandoned on average across 50 studies.<span class="src">Baymard Institute, 2025</span></p></div>
+        </div>
+        <p style="margin-top:18px">The top fixable reason is <b>surprise extra costs</b>: 39% of abandoners in Baymard’s survey; in a 2024 Baymard survey, 48% of US shoppers who abandoned a checkout blamed extra costs like shipping, tax and fees. Show the full price early, allow guest checkout, and offer express wallets. Shopify reports Shop Pay lifts conversion by up to 50% vs guest checkout in its own study; treat that as a ceiling.</p>
+        <span class="src">Baymard; Shopify (vendor study, 2023)</span>
+      </div>
+    </div>
+    <div class="sp"></div>
+    <div class="g3">
+      <div class="card lift rv"><h3>Offer architecture</h3><ul><li><b>Quantity breaks</b>: 1 / 2 / 3 with rising savings.</li><li><b>Free-shipping threshold</b> just above your average order. In one A/B test, raising it lifted order value about 6% without hurting conversion (Intelligems, vendor).</li><li><b>One-click post-purchase upsell</b> of a complementary item.</li><li><b>A guarantee</b> that removes the risk of trying.</li></ul></div>
+      <div class="card lift rv d1"><h3>Pre-sell cold traffic</h3><p>Someone who just saw your ad doesn’t yet trust you. An advertorial or listicle page (problem → mechanism → proof → offer) can warm them up before the product page, especially for higher-priced or harder-to-explain products.</p><p class="small">Label it as an advertisement. If it only works because readers think it isn’t one, it’s deceptive.</p></div>
+      <div class="card lift rv d2"><h3>Platform costs (Shopify, US)</h3><ul><li>Basic plan: <b>$29/mo</b> billed yearly, $39 monthly.</li><li>Shopify Payments online: <b>2.9% + 30¢</b> per standard card.</li><li>A third-party gateway adds a <b>2%</b> fee on Basic.</li><li>Free themes (e.g. Horizon, Dawn) are fast and enough to start.</li></ul><span class="src">Shopify pricing page; check live prices</span></div>
+    </div>
+    <div class="sp"></div>
+    <h3 class="rv">Launch checklist</h3>
+    <div class="prog2 rv"><span id="ckN">0 of 0</span><span class="tr"><i id="ckBar" style="width:0"></i></span></div>
+    <ul class="chk rv" id="chk"></ul>
+    <p class="small" style="margin-top:10px">Your ticks are saved in this browser only.</p>
+  </div>
+</section>
+
+<!-- AFTER THE SALE -->
+<section class="band alt" id="after">
+  <div class="wrap">
+    <p class="ey rv">After the sale</p>
+    <h2 class="rv">The cheapest customer is the one you already have.</h2>
+    <p class="lede rv">Automated emails and texts earn while you sleep. <b>Abandoned-cart flows earn the most per person who receives them.</b></p>
+    <div class="stats" style="margin-top:0">
+      <div class="stat rv"><span class="n" data-n="6.77" data-d="2" data-p="$">$6.77</span><p><b>average revenue per recipient</b> of abandoned-cart emails, the highest of any flow.<span class="src">Klaviyo benchmarks, 2026</span></p></div>
+      <div class="stat rv d1"><span class="n" data-n="4.48" data-d="2" data-p="$">$4.48</span><p><b>per recipient for abandoned-cart texts.</b> SMS works too, with consent.<span class="src">Klaviyo, 2026</span></p></div>
+      <div class="stat rv d2"><span class="n" data-n="3.33" data-d="2" data-p="$">$3.33</span><p><b>per recipient for welcome series</b>, with the highest click rate (6.5%).<span class="src">Klaviyo, 2026</span></p></div>
+      <div class="stat rv d3"><span class="n" data-n="1.5" data-d="1" data-s="%">1.5%</span><p><b>Visa’s merchant dispute-plus-fraud threshold</b> since April 2026. Processors act far earlier: aim for well under 1%.<span class="src">Visa VAMP fact sheet; Checkout.com</span></p></div>
+    </div>
+    <div class="sp"></div>
+    <h3 class="rv">The five flows to set up before launch</h3>
+    <div class="flows">
+      <div class="fl rv"><div><h4>Welcome</h4><span class="when">On email signup</span></div><div class="dots2"><span>Welcome + offer</span><i>→</i><span>Day 2: the story, why it exists</span><i>→</i><span>Day 4: reviews and best sellers</span><i>→</i><span>Day 6: offer reminder</span></div></div>
+      <div class="fl rv"><div><h4>Browse abandonment</h4><span class="when">Viewed, didn’t add to cart</span></div><div class="dots2"><span>2–4 hours: “Still thinking about it?” + top reviews</span></div></div>
+      <div class="fl rv"><div><h4>Cart and checkout abandonment</h4><span class="when">Added, didn’t buy</span></div><div class="dots2"><span>~1 hour: reminder</span><i>→</i><span>~24 hours: objections + proof</span><i>→</i><span>~48 hours: bundle or free shipping</span></div></div>
+      <div class="fl rv"><div><h4>Post-purchase</h4><span class="when">After every order</span></div><div class="dots2"><span>Confirmed + honest delivery window</span><i>→</i><span>Shipped + tracking</span><i>→</i><span>How to get the most out of it</span><i>→</i><span>Delivered + 7–14 days: review request</span></div></div>
+      <div class="fl rv"><div><h4>Win-back</h4><span class="when">60–90 days quiet</span></div><div class="dots2"><span>New product, refill or accessory</span><i>→</i><span>Last-chance offer</span></div></div>
+    </div>
+    <p class="small rv" style="margin-top:14px">Timings are typical starting points, not rules. With dropshipping’s longer delivery, proactive tracking emails prevent “where is my order?” tickets, refund requests and chargebacks.</p>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="band" id="rules">
+  <div class="wrap">
+    <p class="ey rv">The rules</p>
+    <h2 class="rv">What can shut down your store, ad account or payouts.</h2>
+    <p class="lede rv">Most of these are about honesty. <b>Follow them and you also convert better, because trust is the product.</b></p>
+    <div class="g3">
+      <div class="card rv"><h3>Ship when you said</h3><p>The FTC’s Mail, Internet or Telephone Order Rule: you need a reasonable basis to ship within the time you state, or within 30 days if you state none. If you can’t, get the buyer’s consent to the delay or refund promptly. With dropshipping, it’s your responsibility, not your supplier’s.</p><span class="src"><a href="https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule">FTC business guide</a></span></div>
+      <div class="card rv d1"><h3>No fake reviews, ever</h3><p>The FTC’s rule, in force since 21 October 2024, bans fake and AI-generated reviews, buying reviews, undisclosed insider reviews, suppressing bad reviews and fake follower or view counts. Penalties exceed $50,000 per violation.</p><span class="src"><a href="https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials">FTC final rule, Aug 2024</a></span></div>
+      <div class="card rv d2"><h3>Creators must disclose</h3><p>Paid or gifted creator content needs a clear disclosure like “#ad” or “Paid partnership”, placed where people can’t miss it. Vague tags like #collab or #partner don’t count, platform toggles may not be enough alone, and brands can share liability.</p><span class="src"><a href="https://www.ftc.gov/influencers">FTC Disclosures 101</a></span></div>
+      <div class="card rv"><h3>Honest urgency and discounts</h3><p>No timers that reset, invented stock levels or fake viewer counts. In the EU, a “was” price must be your lowest price in the previous 30 days (Omnibus Directive).</p><span class="src">FTC dark patterns report; EU Commission Omnibus guidance</span></div>
+      <div class="card rv d1"><h3>Selling to the EU</h3><p>Since 13 December 2024 the General Product Safety Regulation requires an EU-based responsible person for products sold to EU consumers, with their name, postal and email address shown on the listing. Check how it applies to your model.</p><span class="src">CMS law summary; European Commission GPSR Q&amp;A</span></div>
+      <div class="card rv d2"><h3>Imports and tariffs</h3><p>With US de minimis gone, every parcel can owe duties and fees. Use Delivered Duty Paid shipping so customers never get a surprise bill on delivery, and price on landed cost.</p></div>
+      <div class="card rv"><h3>No knockoffs or false claims</h3><p>Don’t sell copies of trademarked or patented products, use other brands’ photos or videos, or make health and medical claims you can’t prove. Ad platforms reject them and payment processors freeze funds.</p></div>
+      <div class="card rv d1"><h3>Keep disputes low</h3><p>Use a clear card-statement name, answer support within a day, refund fast when you’re wrong and share tracking. New stores can face payout holds or reserves while they build history.</p></div>
+      <div class="card rv d2"><h3>Taxes and paperwork</h3><p>Register the business, keep records and collect sales tax where you have nexus. Since <i>South Dakota v. Wayfair</i> (2018), US states can require it of out-of-state sellers above their thresholds.</p></div>
+    </div>
+    <p class="small rv" style="margin-top:18px">This is general information from public sources, not legal or tax advice. Rules change, especially tariffs. Check current official guidance or a professional for your situation.</p>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section class="band dark" id="plan">
+  <div class="wrap">
+    <p class="ey rv">Your first 30 days</p>
+    <h2 class="rv">From idea to first profitable ad in four weeks.</h2>
+    <p class="lede rv">A realistic plan, not a promise. <b>Budget only what you can afford to lose while you learn.</b></p>
+    <div class="plan">
+      <div class="wk rv"><span class="w">Week 1</span><h3>Find</h3><ul><li>List 20 ideas from TikTok Creative Center and Meta Ad Library.</li><li>Score each; shortlist 3.</li><li>Run the profit simulator for each.</li><li>Order samples; read 2–3 star competitor reviews for language.</li></ul></div>
+      <div class="wk rv d1"><span class="w">Week 2</span><h3>Build</h3><ul><li>Store on a fast free theme, mobile first.</li><li>Product page using the anatomy above.</li><li>Policies, contact, tracking page, FAQ.</li><li>Welcome, cart and post-purchase flows.</li><li>Film 15–20 raw clips per product with the samples.</li></ul></div>
+      <div class="wk rv d2"><span class="w">Week 3</span><h3>Launch</h3><ul><li>3–5 distinct concepts per product, 2–3 hooks each.</li><li>One testing campaign, broad targeting.</li><li>Check daily: hook rate, CTR, cost per order vs break-even.</li><li>Kill losers by your rule, not your feelings.</li></ul></div>
+      <div class="wk rv d3"><span class="w">Week 4</span><h3>Learn and scale</h3><ul><li>New hooks on winning bodies.</li><li>Move winners to scaling; raise budgets 20–30% at a time.</li><li>Add bundles or an upsell.</li><li>Ask real buyers for reviews after delivery.</li><li>Plan the next product batch.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="mistakes">
+  <div class="wrap">
+    <p class="ey rv">Mistakes</p>
+    <h2 class="rv">Ten ways new stores lose money.</h2>
+    <div class="mist">
+      <div class="rv"><b>Testing one ad and calling the product dead</b><span>A product needs several genuinely different concepts before you judge it.</span></div>
+      <div class="rv"><b>Making twenty near-identical ads</b><span>Same video, new colours. Meta reads it as one ad and your test learns nothing.</span></div>
+      <div class="rv"><b>Never doing the break-even sum</b><span>Forgetting fees, refunds and duties turns “profitable” campaigns into losses.</span></div>
+      <div class="rv"><b>Promising fast delivery you can’t keep</b><span>It breaks the FTC rule, invites chargebacks and kills reviews.</span></div>
+      <div class="rv"><b>Copying competitors’ ads frame for frame</b><span>It risks takedowns, and you inherit their fatigue instead of finding your angle.</span></div>
+      <div class="rv"><b>Installing every app</b><span>Each adds scripts and slows the page that your ads pay to send people to.</span></div>
+      <div class="rv"><b>Fake reviews, timers or stock counters</b><span>Illegal in the US and EU, and shoppers increasingly spot them.</span></div>
+      <div class="rv"><b>Doubling the budget overnight</b><span>Big jumps can reset Meta’s learning. Scale in steps.</span></div>
+      <div class="rv"><b>Skipping email and SMS</b><span>Abandoned-cart and post-purchase flows recover sales you already paid for.</span></div>
+      <div class="rv"><b>Quitting after the first product</b><span>The skill compounds: research, creative and testing get faster each round.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section class="band alt" id="sources">
+  <div class="wrap">
+    <p class="ey rv">Sources</p>
+    <h2 class="rv">Where every number comes from.</h2>
+    <p class="lede rv">Researched December 2026. <b>Vendor and agency benchmarks are estimates; official and academic sources carry more weight.</b></p>
+    <div class="srcs">
+      <h4>Regulators and platforms</h4>
+      <ul>
+        <li><a href="https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule">FTC: Business guide to the Mail, Internet, or Telephone Order Merchandise Rule</a></li>
+        <li><a href="https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials">FTC: Final rule banning fake reviews and testimonials (2024)</a></li>
+        <li><a href="https://www.ftc.gov/influencers">FTC: Disclosures 101 for social media influencers</a></li>
+        <li><a href="https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf">FTC: Bringing Dark Patterns to Light (2022)</a></li>
+        <li><a href="https://acm.nl/en/node/23838">ACM (Netherlands): misleading countdown timers</a></li>
+        <li><a href="https://corporate.visa.com/content/dam/VCOM/corporate/visa-perspectives/security-and-trust/documents/visa-acquirer-monitoring-program-fact-sheet-2025.pdf">Visa: Acquirer Monitoring Program fact sheet (2025)</a></li>
+        <li><a href="https://support.checkout.com/hc/en-us/articles/23330844282514-What-are-the-thresholds-for-disputes-and-fraud-under-Visa-s-Acquirer-Monitoring-Program-VAMP">Checkout.com: VAMP thresholds</a></li>
+        <li><a href="https://www.rpclegal.com/snapshots/consumer/spring-2022/european-commission-publishes-guidance-on-price-promotions-under-the-omnibus-directive/">RPC: Commission guidance on price promotions (Omnibus)</a></li>
+        <li><a href="https://cms.law/en/cze/legal-updates/the-new-eu-general-product-safety-regulation-what-you-need-to-know">CMS: The EU General Product Safety Regulation</a></li>
+        <li><a href="https://ads.tiktok.com/help/article/creative-best-practices">TikTok Ads: Creative best practices for performance ads</a></li>
+        <li><a href="https://ads.tiktok.com/business/library/Auction_Ads_Creative_Tips.pdf">TikTok: Auction Ads Creative Tips (PDF)</a></li>
+        <li><a href="https://www.shopify.com/pricing">Shopify: Pricing</a></li>
+        <li><a href="https://www.shopify.com/blog/shop-pay">Shopify: Shop Pay</a></li>
+        <li><a href="https://www.shopify.com/blog/break-even-roas-calculator">Shopify: Break-even ROAS calculator</a></li>
+        <li><a href="https://www.shopify.com/blog/ad-library-facebook">Shopify: How to use the Facebook Ad Library</a></li>
+        <li><a href="https://www.shopify.com/blog/ugc-ads">Shopify: UGC ads</a></li>
+        <li><a href="https://web.dev/articles/vitals">web.dev: Core Web Vitals</a></li>
+      </ul>
+      <h4>Research and studies</h4>
+      <ul>
+        <li><a href="https://web.dev/case-studies/milliseconds-make-millions">Deloitte for Google: Milliseconds Make Millions</a></li>
+        <li><a href="https://business.google.com/uk/think/marketing-strategies/mobile-page-speed-load-time/">Google/SOASTA: mobile page speed and bounce</a></li>
+        <li><a href="https://spiegel.medill.northwestern.edu/How-Online-Reviews-Influence-Sales">Spiegel Research Center: How online reviews influence sales</a></li>
+        <li><a href="https://baymard.com/lists/cart-abandonment-rate">Baymard Institute: Cart abandonment rate</a></li>
+        <li><a href="https://baymard.com/research-articles/current-state-ecommerce-product-page-ux">Baymard Institute: Product page UX</a></li>
+        <li><a href="https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/">Anderson &amp; Simester: Effects of $9 price endings (2003)</a></li>
+        <li><a href="https://news.adobe.com/news/2026/01/adobe-holiday-shopping-season">Adobe: 2025 holiday shopping season</a></li>
+        <li><a href="https://personalmba.com/levels-of-awareness/">The Personal MBA: Schwartz’s levels of awareness</a></li>
+        <li>Tversky &amp; Kahneman (1992), Advances in Prospect Theory, Journal of Risk and Uncertainty</li>
+      </ul>
+      <h4>Industry data and commentary (estimates)</h4>
+      <ul>
+        <li><a href="https://www.triplewhale.com/blog/facebook-ads-benchmarks">Triple Whale: Facebook ads benchmarks</a></li>
+        <li><a href="https://billo.app/creative-insider/data-insights/hook-rate-benchmarks/">Billo: Hook rate benchmarks</a></li>
+        <li><a href="https://motionapp.com/library/glossary/thumbstop-rate">Motion: Thumbstop / hook rate</a></li>
+        <li><a href="https://www.klaviyo.com/blog/abandoned-cart-benchmarks">Klaviyo: Abandoned cart benchmarks</a></li>
+        <li><a href="https://www.emarketer.com/content/tiktok-shop-growth-points-bigger-role-us-ecommerce-landscape">eMarketer: TikTok Shop’s growth</a></li>
+        <li><a href="https://www.jonloomer.com/meta-andromeda/">Jon Loomer: Meta Andromeda</a></li>
+        <li><a href="https://www.adexchanger.com/data-driven-thinking/what-metas-andromeda-update-actually-changes-and-what-it-doesnt/">AdExchanger: What Andromeda changes</a></li>
+        <li><a href="https://www.thedrum.com/profile/golley-slater-group/article/creative-is-the-new-targeting-what-meta-s-andromeda-means-for-marketers">The Drum: Creative is the new targeting</a></li>
+        <li><a href="https://www.intelligems.io/resources/customer-stories/boost-aov-by-upping-your-free-shipping-threshold">Intelligems: Free-shipping threshold test</a></li>
+        <li><a href="https://www.practicalecommerce.com/ecommerce-after-de-minimis-tariff-exemption">Practical Ecommerce: Ecommerce after de minimis</a></li>
+        <li><a href="https://branvas.com/blogs/news/de-minimis-end-small-ecommerce-impact">Branvas: One year after de minimis</a></li>
+        <li><a href="https://www.printful.com/uk/blog/how-profitable-is-dropshipping">Printful: How profitable is dropshipping</a></li>
+        <li><a href="https://trueprofit.io/blog/dropshipping-success-rate">TrueProfit: Dropshipping success rate</a></li>
+        <li><a href="https://www.trendtrack.io/blog-post/how-to-find-trending-products-on-facebook">TrendTrack: Finding trending products on Facebook</a></li>
+        <li><a href="https://dodropshipping.com/what-is-a-winning-dropshipping-product/">DoDropshipping: What is a winning product</a></li>
+        <li><a href="https://www.influencermarketinghub.com/ugc-video">InfluencerMarketingHub: UGC video ads guide</a></li>
+        <li><a href="https://motionapp.com/blog/how-to-write-ugc-ad-scripts">Motion: How to write UGC ad scripts</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>E-commerce playbook · researched and compiled December 2026</span><span>General information, not legal, tax or financial advice.</span><a href="#top" style="color:#2997ff">Back to top</a></div>
+</footer>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hasIO='IntersectionObserver' in window;
+
+/* count-up */
+function countUp(root){
+  const els=root.matches&&root.matches('[data-n]')?[root]:$$('[data-n]',root);
+  els.forEach(el=>{
+    if(el.dataset.done||reduce)return;
+    el.dataset.done='1';
+    const end=parseFloat(el.dataset.n),dec=+(el.dataset.d||0),pre=el.dataset.p||'',suf=el.dataset.s||'';
+    const fmt=v=>pre+v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;
+    const t0=performance.now(),dur=1500;
+    const step=t=>{const k=Math.min(1,(t-t0)/dur),e=1-(1-k)**3;el.textContent=fmt(end*e);if(k<1)requestAnimationFrame(step);else el.textContent=fmt(end)};
+    requestAnimationFrame(step);
+  });
+}
+
+/* reveal on scroll */
+const revealIO=hasIO?new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');countUp(e.target);revealIO.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:0.01}):null;
+function watch(root){ if(!revealIO){$$('.rv',root).forEach(el=>el.classList.add('in'));return} $$('.rv',root).forEach(el=>revealIO.observe(el)); }
+const statIO=hasIO?new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){countUp(e.target);statIO.unobserve(e.target)}})},{threshold:0.3}):null;
+
+/* product scorecard */
+const crit=[
+  {k:'wow',w:15,t:'Visible wow',d:'The benefit is obvious in a silent 5-second clip.'},
+  {k:'pain',w:15,t:'Solves a real pain or feeds a passion',d:'Pets, babies, cars, home, fitness, beauty, hobbies.'},
+  {k:'rare',w:10,t:'Not at the local store',d:'Or clearly better than what is.'},
+  {k:'margin',w:15,t:'Price at least 3× landed cost',d:'Product + shipping + duties, a common rule of thumb.'},
+  {k:'price',w:8,t:'Impulse-friendly price',d:'High enough to absorb ad costs, low enough to buy without research.'},
+  {k:'ship',w:8,t:'Ships well',d:'Light, compact, not fragile, no liquids or tricky batteries.'},
+  {k:'ret',w:7,t:'Low return risk',d:'No sizing, simple to use, hard to get wrong.'},
+  {k:'angles',w:8,t:'Many ad angles',d:'Problem, gift, identity, demo, humour.'},
+  {k:'sat',w:7,t:'Not saturated',d:'Few stores scaling it in the ad libraries.'},
+  {k:'legal',w:7,t:'Safe and legal to sell',d:'No knockoffs, no medical claims, allowed by ad policies.'}
+];
+const cSaved=load('pb-score',{});
+$('#crit').innerHTML=crit.map(c=>`<li><label for="c-${c.k}"><input type="checkbox" id="c-${c.k}" data-k="${c.k}" ${cSaved[c.k]?'checked':''}><span><b>${c.t}</b><span>${c.d}</span></span><em>${c.w} pts</em></label></li>`).join('');
+function score(){
+  let s=0;const st={};
+  crit.forEach(c=>{const on=$('#c-'+c.k).checked;st[c.k]=on;if(on)s+=c.w});
+  save('pb-score',st);
+  $('#scoreN').textContent=s;
+  $('#ringArc').style.strokeDashoffset=String(326.7*(1-s/100));
+  const any=Object.values(st).some(Boolean);
+  let v='Tick everything that’s true about your product idea.';
+  if(any){
+    if(!st.legal)v='Not until it’s safe and legal to sell. Fix that first.';
+    else if(s>=80)v='Strong candidate. Order a sample and plan three ad concepts.';
+    else if(s>=60)v='Test with caution. Fix the weak spots with your angle or offer.';
+    else v='Pass for now. Testing costs money; keep looking.';
+  }
+  $('#scoreV').textContent=v;
+}
+$('#crit').addEventListener('change',score);
+score();
+
+/* awareness ladder */
+const levels=[
+  {n:'Unaware',who:'Doesn’t know they have the problem, or that a fix exists. The biggest audience, and the hardest to sell.',job:'Lead with a story, an identity or a striking visual, not the product. Earn attention first, then reveal the problem.',hook:'I didn’t realise how bad my sleep was until I changed one thing in my bedroom.',fmt:'POV stories, before/after, satisfying visuals'},
+  {n:'Problem aware',who:'Feels the pain every day but hasn’t found a solution they trust.',job:'Name the pain precisely, in their words. Agitate briefly, then reveal that a fix exists.',hook:'If your dog drags you down the street on every walk, watch this.',fmt:'Problem → fix → proof, UGC testimonial'},
+  {n:'Solution aware',who:'Knows solutions exist and may have tried some. Hasn’t chosen yours.',job:'Explain your unique mechanism: why this works when the usual fixes fail.',hook:'Why most no-pull harnesses fail, and the front-clip design that doesn’t.',fmt:'Us vs them, demo, how-it-works carousel'},
+  {n:'Product aware',who:'Has seen your product, maybe visited the page. Not convinced yet.',job:'Remove doubt: reviews, real results, comparisons, guarantees, answers to objections.',hook:'I read every 1-star review of this before I bought it. Here’s what they got wrong.',fmt:'Review compilations, green-screen replies, founder story'},
+  {n:'Most aware',who:'Wants it. Needs a reason to act now.',job:'Make the offer: bundle, free shipping, a real deadline, back in stock.',hook:'It’s back in stock, and this time there’s a two-pack.',fmt:'Static offer ads, retargeting, email and SMS'}
+];
+let li=1;
+function ladder(){
+  $('#lad').innerHTML=levels.map((l,i)=>`<button role="tab" id="lt${i}" aria-selected="${i===li}" tabindex="${i===li?0:-1}" style="height:${40+i*15}%">${l.n}</button>`).join('');
+  const l=levels[li];
+  $('#ladP').innerHTML=`<div class="card"><h4>Who they are</h4><p>${l.who}</p></div><div class="card"><h4>What the ad must do</h4><p>${l.job}</p><p class="small">Best formats: ${l.fmt}</p></div><div class="card"><h4>Example opening line</h4><q>${l.hook}</q></div>`;
+}
+$('#lad').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;li=+b.id.slice(2);ladder();$('#lt'+li).focus()});
+$('#lad').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();li=(li+(e.key==='ArrowRight'?1:levels.length-1))%levels.length;ladder();$('#lt'+li).focus()});
+ladder();
+
+/* triggers */
+const trig=[
+  ['Visible transformation','Before and after in one frame. The brain gets the payoff before the pitch.','Open on the “after”.'],
+  ['“I didn’t know this existed”','Novelty plus a curiosity gap: show the result, delay the explanation.','Hold the reveal for two seconds.'],
+  ['Identity','People buy what fits who they are, or want to be.','“For dog owners who…”'],
+  ['Sensory satisfaction','The click, pour, glow or perfect fit. Oddly satisfying is a buying signal.','Close-ups with sound on.'],
+  ['Social proof','“People like me bought it.” One of Cialdini’s core principles of influence.','Real reviews, comments, reaction videos.'],
+  ['Loss aversion','Losses weigh roughly twice as much as equal gains (Tversky & Kahneman, 1992).','Show what the problem keeps costing them.'],
+  ['Anchoring','The first number sets the scale for every number after it.','“This $39 thing replaced my $200 ___.”'],
+  ['Ease','Fewer steps feels like more value. Effort is a hidden price.','“One tap.” “Ten seconds.” “No tools.”']
+];
+$('#trig').innerHTML=trig.map((t,i)=>`<div class="card lift rv d${i%4}"><h3>${t[0]}</h3><p>${t[1]}</p><p class="small"><b>Ad move:</b> ${t[2]}</p></div>`).join('');
+
+/* hooks */
+const hooks=[
+  ['Curiosity','I didn’t know I needed this until I tried it.'],
+  ['Curiosity','Things that just make sense:'],
+  ['Curiosity','Why is nobody talking about this?'],
+  ['Curiosity','This is the weirdest thing I own, and I use it every day.'],
+  ['Curiosity','The happiness entering my body after ___.'],
+  ['Problem','If you ___, you need to see this.'],
+  ['Problem','Stop ___. Do this instead.'],
+  ['Problem','You’ve been ___ wrong your whole life.'],
+  ['Problem','POV: you finally fixed ___.'],
+  ['Problem','My ___ used to look like this. Now look.'],
+  ['Proof','I tested ___ for 30 days. Here’s the honest result.'],
+  ['Proof','Reading the 1-star reviews so you don’t have to.'],
+  ['Proof','My ___ laughed when I bought this. Now they want one.'],
+  ['Proof','Rating viral ___ gadgets. This one surprised me.'],
+  ['Identity','Things every ___ should own.'],
+  ['Identity','If you’re the friend who ___, this is for you.'],
+  ['Identity','Gift idea for the person who has everything.'],
+  ['Offer','This $__ thing replaced my $__ ___.'],
+  ['Offer','Don’t buy ___ until you’ve seen this.'],
+  ['Offer','It’s back in stock, and this time there’s a two-pack.'],
+  ['Visual','Split screen: before on the left, after on the right, in the very first frame.'],
+  ['Visual','The product doing the “impossible” thing in second one.'],
+  ['Visual','Hands-in-frame close-up: the click, pour, snap or glow, sound on.'],
+  ['Visual','A reaction face first, then reveal what caused it.'],
+  ['Visual','Drop, spill or stretch test: the moment people expect it to fail.']
+];
+const cats=['All','Curiosity','Problem','Proof','Identity','Offer','Visual'];
+let hc='All';
+function renderHooks(){
+  $('#hchips').innerHTML=cats.map(c=>`<button class="pill" aria-pressed="${c===hc}" data-c="${c}">${c}</button>`).join('');
+  $('#hlist').innerHTML=hooks.map((h,i)=>[h,i]).filter(([h])=>hc==='All'||h[0]===hc).map(([h,i])=>`<div class="hook"><q class="${h[0]==='Visual'?'v':''}">${h[1]}</q><div class="row"><span class="tag">${h[0]}</span><button class="cp" data-h="${i}">Copy</button></div></div>`).join('');
+}
+$('#hchips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hc=b.dataset.c;renderHooks()});
+function copyText(t,btn){
+  const orig=btn.dataset.o||btn.textContent;btn.dataset.o=orig;
+  const done=ok=>{btn.textContent=ok?'Copied':'Select to copy';setTimeout(()=>{btn.textContent=orig},1500)};
+  try{navigator.clipboard.writeText(t).then(()=>done(true),()=>done(false))}catch(err){done(false)}
+}
+$('#hlist').addEventListener('click',e=>{const b=e.target.closest('button[data-h]');if(!b)return;copyText(hooks[+b.dataset.h][1],b)});
+renderHooks();
+$$('button[data-copy]').forEach(b=>b.addEventListener('click',()=>copyText($('#'+b.dataset.copy).textContent,b)));
+
+/* formats carousel */
+const fmts=[
+  ['v1','UGC testimonial','A real customer or creator talks to camera about life before and after.','Problem and product aware','Phone, natural light, selfie framing; product in hand by second 3.'],
+  ['v2','Problem → fix → proof','Three fast beats: the pain, the fix, the evidence. The most universal structure.','Problem aware','Show the frustration for real, then the fix in one continuous take.'],
+  ['v3','Before / after','Let the transformation do the talking.','Unaware to problem aware','Same angle, same light; split screen or swipe. Only real results.'],
+  ['v4','Unboxing and first reaction','Curiosity plus genuine emotion. Real first reactions can’t be faked.','Solution aware','Overhead shot, sound on; let the reaction breathe.'],
+  ['v5','Us vs them','Your product beside the usual fix, under the same conditions.','Solution aware','Side-by-side test. Keep it fair and true; don’t use rivals’ trademarks.'],
+  ['v6','Founder or maker story','Why this exists, told by the person who made it happen.','Product aware, retargeting','One honest take, specific details, no script-reading voice.'],
+  ['v7','Green-screen reply','A creator reacts to a real comment, review or question.','Product aware: objections','Use TikTok’s green screen with the comment visible.'],
+  ['v8','Three reasons why','A listicle in video form: one cut per reason.','Product aware','Big on-screen labels; strongest reason first.'],
+  ['v9','Static review card','A real review over a clean product photo.','Most aware, retargeting','Short quote, stars, customer’s first name if permitted.'],
+  ['v10','Static benefit callouts','A product photo with 3–4 arrows pointing to benefits.','Solution aware','Benefits, not specs: “Stays cold 24h”, not “Double-wall steel”.'],
+  ['v11','How-it-works carousel','Step-by-step cards that teach the mechanism.','Solution aware, complex products','One step per card; end with the result and offer.']
+];
+$('#car').innerHTML=fmts.map(f=>`<article><div class="vis ${f[0]}"><span>${f[1]}</span></div><h3>${f[1]}</h3><p>${f[2]}</p><dl><dt>Best for</dt><dd>${f[3]}</dd><dt>How to shoot</dt><dd>${f[4]}</dd></dl></article>`).join('');
+const car=$('#car');
+const carStep=d=>{const a=car.querySelector('article');const w=a?a.getBoundingClientRect().width+18:300;car.scrollBy({left:d*w,behavior:reduce?'auto':'smooth'})};
+$('#cPrev').addEventListener('click',()=>carStep(-1));
+$('#cNext').addEventListener('click',()=>carStep(1));
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();carStep(1)}if(e.key==='ArrowLeft'){e.preventDefault();carStep(-1)}});
+
+/* ad anatomy beats */
+const beats=$$('.beat');
+const screens=$$('#aScr .sc');
+beats.forEach((b,i)=>{
+  const m=b.querySelector('.mini');const s=screens[i];if(!m||!s)return;
+  const ph=document.createElement('div');ph.className='phone';
+  const sc=document.createElement('div');sc.className='scr';
+  const c=s.cloneNode(true);c.classList.add('on');sc.appendChild(c);
+  const isl=document.createElement('div');isl.className='island';
+  ph.appendChild(sc);ph.appendChild(isl);m.appendChild(ph);
+});
+function setBeat(i){beats.forEach((b,j)=>b.classList.toggle('on',j===i));screens.forEach((s,j)=>s.classList.toggle('on',j===i))}
+setBeat(0);
+if(hasIO){const beatIO=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)setBeat(+e.target.dataset.i)})},{rootMargin:'-45% 0px -45% 0px'});beats.forEach(b=>beatIO.observe(b))}
+
+/* profit simulator */
+const presets=[
+  {sp:49,sc:12,ss:7,sr:5,sm:15,st:2.4,sv:1.5},
+  {sp:79,sc:22,ss:10,sr:4,sm:15,st:3.2,sv:2.8},
+  {sp:25,sc:6,ss:9,sr:6,sm:15,st:2.6,sv:2.2}
+];
+const ids=['sp','sc','ss','sr','sm','st','sv'];
+const money=v=>(v<0?'−$':'$')+Math.abs(v).toFixed(2);
+const fmtIn={sp:v=>'$'+(+v).toFixed(0),sc:v=>'$'+(+v).toFixed(2),ss:v=>'$'+(+v).toFixed(2),sr:v=>(+v).toFixed(1)+'% of price',sm:v=>'$'+(+v).toFixed(2),st:v=>(+v).toFixed(1)+'%',sv:v=>(+v).toFixed(1)+'%'};
+const simSaved=load('pb-sim',null);
+const initVals=simSaved&&ids.every(k=>typeof simSaved[k]==='number')?simSaved:presets[0];
+ids.forEach(k=>{$('#'+k).value=initVals[k]});
+function sim(){
+  const v={};ids.forEach(k=>{v[k]=parseFloat($('#'+k).value);$('#o-'+k).textContent=fmtIn[k](v[k])});
+  save('pb-sim',v);
+  const fees=v.sp*0.029+0.30,ref=v.sp*v.sr/100;
+  const contrib=v.sp-v.sc-v.ss-fees-ref;
+  const cm=contrib/v.sp;
+  const cpc=(v.sm/1000)/(v.st/100);
+  const cpa=cpc/(v.sv/100);
+  const roas=v.sp/cpa;
+  const profit=contrib-cpa;
+  const p1k=(1000/cpa)*profit;
+  $('#k-be').textContent=cm>0?(1/cm).toFixed(2)+'×':'never';
+  $('#k-roas').textContent=roas.toFixed(2)+'×';
+  $('#k-cpa').textContent=money(cpa);
+  const pk=$('#k-p1k');pk.textContent=money(p1k);pk.style.color=p1k>=0?'var(--good)':'var(--bad)';
+  const vd=$('#verdict'),vs=$('#vsub');
+  if(contrib<=0){vd.className='no';vd.textContent='This product loses money before a single ad runs.';vs.textContent='Costs, fees and refunds exceed the price. Raise the price, bundle, or find a cheaper supplier.'}
+  else if(profit>=0){vd.className='ok';vd.textContent=`Profitable: about ${money(profit)} per order after ads.`;vs.textContent=`Your ROAS of ${roas.toFixed(2)}× clears the break-even of ${(1/cm).toFixed(2)}×. Margin of safety is thin below about 0.5× above break-even.`}
+  else{const need=cpc/contrib*100;vd.className='no';vd.textContent=`Losing about ${money(-profit)} on every order.`;vs.textContent=`You need ${(1/cm).toFixed(2)}× ROAS and you’re at ${roas.toFixed(2)}×. At this click cost, conversion must reach about ${need.toFixed(1)}%, or raise CTR, order value or margin.`}
+  const rows=[['Product',v.sc,''],['Shipping, duties',v.ss,''],['Payment fees',fees,''],['Refunds',ref,''],['Ads per order',cpa,'ads'],[profit>=0?'Profit':'Loss',Math.abs(profit),profit>=0?'pos':'neg']];
+  const max=Math.max(v.sp,v.sc+v.ss+fees+ref+cpa);
+  $('#wf').innerHTML=`<div class="wr"><span><b>Price</b></span><span class="wt"><i style="width:${(v.sp/max*100).toFixed(1)}%;background:var(--ink)"></i></span><span>${money(v.sp)}</span></div>`+rows.map(r=>`<div class="wr ${r[2]}"><span>${r[0]}</span><span class="wt"><i style="width:${Math.max(.5,r[1]/max*100).toFixed(1)}%"></i></span><span>${r[2]==='neg'?'−':''}$${r[1].toFixed(2)}</span></div>`).join('');
+  $$('.presets .pill').forEach((b,i)=>{const p=presets[i];b.setAttribute('aria-pressed',String(ids.every(k=>Math.abs(p[k]-v[k])<1e-9)))});
+}
+$('#ctl').addEventListener('input',sim);
+$$('.presets .pill').forEach(b=>b.addEventListener('click',()=>{const p=presets[+b.dataset.pre];ids.forEach(k=>{$('#'+k).value=p[k]});sim()}));
+sim();
+$('#ber').innerHTML=[20,30,40,50,60].map(m=>`<div class="wr"><span>${m}% margin</span><span class="wt"><i style="width:${(100/m/5*100).toFixed(0)}%"></i></span><span>${(100/m).toFixed(2)}×</span></div>`).join('');
+
+/* product page anatomy */
+const ana={
+  bar:['Announcement bar','One line that removes a fear before it forms: the free-shipping threshold, the returns window or the delivery time.','Surprise extra costs are the top fixable reason shoppers abandon (Baymard).'],
+  gal:['Gallery: demo first','Lead with a looping video or GIF of the product working. Then lifestyle shots, scale (in a hand), close-up details and what’s in the box.','Images heavily drive purchase decisions; caption them so the point is obvious (Baymard).'],
+  rate:['Stars and count by the title','Shoppers look for proof before they read. Link the stars to the reviews section.','Five reviews lift purchase likelihood about 270% vs none; ratings of 4.2–4.7 tend to convert better than ratings near a perfect 5.0 (Spiegel Research Center).'],
+  title:['Headline = the outcome','Name the result, not the SKU. “Golden hour in any room” beats “LED Sunset Projection Lamp 16-Colour USB”. Put the plain product name just below for search.','Apple’s rule: big promise, small specs.'],
+  price:['An honest anchor','Show a compare-at price only if you really sold at it. In the EU it must be your lowest price in the previous 30 days.','In field experiments, prices ending in 9 lifted demand, most for new items (Anderson & Simester, 2003).'],
+  qty:['Quantity breaks','1 / 2 / 3 with rising savings. Pre-select or badge the middle option only if it’s truly the most popular.','Higher order value lowers your break-even and lets you outbid competitors for the same customer.'],
+  atc:['One big button, sticky on mobile','Reserve your one accent colour for buying. Keep express wallets visible right under it.','Shopify reports Shop Pay converts up to 50% better than guest checkout in its own study.'],
+  trust:['Delivery date and guarantee','A real date range, the returns policy and payment icons directly under the button, where doubt peaks.','Under the FTC rule you must ship within the time you state, so state honest times.'],
+  bul:['Benefit bullets','Three or four bullets, each a benefit with a proof point. Scannable in two seconds on a phone.','Write in the words customers use in reviews.'],
+  how:['How it works','Three steps or a short loop that explains the mechanism: why this works where other fixes fail.','This is the “unique mechanism” your ad promised. Keep the story consistent.'],
+  vs:['Us vs the usual way','Compare against the common alternative, not a named rival’s trademark. Keep every claim true and testable.','Great for solution-aware shoppers who are comparing options.'],
+  rev:['Photo and video reviews','Real customer photos and clips, with filters for what people care about. Ask for reviews after delivery.','Never fake, buy or AI-generate reviews: banned by the FTC since October 2024.'],
+  faq:['FAQ = objections','Answer what your comments and DMs ask: delivery time, sizing, cleaning, what if it doesn’t work, returns.','Every unanswered question is a reason to leave and “think about it”.']
+};
+let ak='gal';
+const anaD=$('#anaD'),anaR=$('#anaR'),wire=$('#wire');
+function placeAna(){
+  const blk=wire.querySelector(`[data-k="${ak}"]`);
+  if(innerWidth<900&&blk){blk.after(anaD)}else if(anaD.parentElement!==anaR){anaR.prepend(anaD)}
+}
+function showAna(){
+  const a=ana[ak];
+  $$('.blk',wire).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===ak)));
+  anaD.innerHTML=`<h3>${a[0]}</h3><p>${a[1]}</p><p class="why">${a[2]}</p>`;
+  placeAna();
+}
+wire.addEventListener('click',e=>{const b=e.target.closest('.blk');if(!b)return;ak=b.dataset.k;showAna()});
+let rzT=0;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(placeAna,150)});
+showAna();
+
+/* checklist */
+const ck=['Custom domain and a simple logo','Fast free theme, checked on a real phone','Product page built on the anatomy above','Your own photos and video from samples','Honest delivery times on product page and checkout','Shipping, refund, privacy and terms pages','Contact page with a real email and response time','Order-tracking page','FAQ answering the top five objections','Reviews app, real reviews only','Quantity breaks or a bundle offer','Free-shipping threshold just above your average order','Express checkout: Shop Pay, Apple Pay, PayPal','Email capture and welcome flow','Cart and checkout abandonment flows','Post-purchase shipping-update flow','Meta and TikTok pixels plus server-side events, tested','A full test order placed on a phone'];
+const ckS=load('pb-check',{});
+$('#chk').innerHTML=ck.map((t,i)=>`<li><label for="ck${i}"><input type="checkbox" id="ck${i}" ${ckS[i]?'checked':''}><span>${t}</span></label></li>`).join('');
+function ckUpd(){const st={};let n=0;ck.forEach((t,i)=>{const on=$('#ck'+i).checked;if(on){st[i]=1;n++}});save('pb-check',st);$('#ckN').textContent=`${n} of ${ck.length} done`;$('#ckBar').style.width=(n/ck.length*100)+'%'}
+$('#chk').addEventListener('change',ckUpd);ckUpd();
+
+/* nav active link */
+const navS=$('#navS');
+const links=$$('a',navS);
+const secIO=hasIO?new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const a=links.find(l=>l.getAttribute('href')==='#'+e.target.id);if(!a)return;links.forEach(l=>l.classList.toggle('on',l===a));navS.scrollTo({left:a.offsetLeft-navS.clientWidth/2+a.clientWidth/2,behavior:reduce?'auto':'smooth'})})},{rootMargin:'-40% 0px -55% 0px'}):null;
+if(secIO)links.forEach(l=>{const s=document.querySelector(l.getAttribute('href'));if(s)secIO.observe(s)});
+
+/* start reveals last, after dynamic content exists */
+watch(document);
+$$('.fun').forEach(f=>{if(!f.classList.contains('rv'))f.classList.add('in')});
+if(statIO)$$('.stat').forEach(s=>statIO.observe(s));
+window.__pbok=1;
+}
+</script>
+</body>
+</html>
