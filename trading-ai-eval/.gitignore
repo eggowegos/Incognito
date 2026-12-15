@@ -1,0 +1,3 @@
+results/**/*.lock
+results/**/pred_*.parquet
+results/**/label.parquet
