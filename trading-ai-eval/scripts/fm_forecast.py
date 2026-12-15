@@ -97,7 +97,7 @@ def run_kronos(tasks, series):
             w = g.iloc[r.i - CTX + 1:r.i + 1].copy()
             w["amount"] = w["volume"] * w[["open", "high", "low", "close"]].mean(axis=1)
             dfs.append(w.reset_index(drop=True)); xts.append(pd.Series(w.index)); yts.append(pd.Series([r.next_date]))
-        res = pred.predict_batch(dfs, xts, yts, pred_len=1, T=1.0, top_p=0.9, sample_count=5, verbose=False)
+        res = pred.predict_batch(dfs, xts, yts, pred_len=1, T=1.0, top_p=0.9, sample_count=1, verbose=False)
         out += [float(d["close"].iloc[0]) for d in res]
         if b % (B * 20) == 0:
             log("kronos", b, "/", len(tasks))
@@ -122,7 +122,11 @@ def main():
         elif name == "timesfm":
             q50, q10, q90 = run_timesfm(tasks, series)
         else:
-            q50, q10, q90 = run_kronos(tasks, series)
+            # Kronos is slow on CPU: score it on 2026 (unseen by every model) for the 6 ETFs and 6 coins only
+            sub = tasks[(tasks.date >= "2026-01-01") & (tasks.cls != "stock")]
+            q50, _, _ = run_kronos(sub, series)
+            q50 = pd.Series(q50, index=sub.index).reindex(tasks.index).values
+            q10 = q90 = None
         df = pd.DataFrame({"q50": q50})
         if q10 is not None:
             df["q10"], df["q90"] = q10, q90
