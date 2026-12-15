@@ -41,7 +41,7 @@ def main():
     T["rev1"] = -(T.close / T.close_lag1 - 1)
     T = T[T.r != 0].dropna(subset=["close_lag20"])
     up = T.r > 0
-    signals = {m: T[m] > T.close for m in models}
+    signals = {m: (T[m] > T.close).where(T[m].notna()) for m in models}   # NaN = not forecast (Kronos subset)
     signals["always_up"] = pd.Series(True, index=T.index)
     signals["momentum_20d"] = T.mom20 > 0
     signals["reversal_1d"] = T.rev1 > 0
@@ -51,7 +51,10 @@ def main():
         for scope, mask in [("all", T.index == T.index), ("us", T.group == "us"), ("crypto", T.group == "crypto"),
                             ("2025", T.year == 2025), ("2026", T.year == 2026),
                             ("us_2026", (T.group == "us") & (T.year == 2026)), ("crypto_2026", (T.group == "crypto") & (T.year == 2026))]:
-            c = (s[mask] == up[mask]).values
+            mask = mask & s.notna().values
+            if mask.sum() == 0:
+                continue
+            c = (s[mask].astype(bool) == up[mask]).values
             base = up[mask].mean()
             r = hit_rate_test(c, p0=max(base, 1 - base))
             r["always_up_rate"] = float(base); r["share_called_up"] = float(s[mask].mean())
@@ -74,11 +77,16 @@ def main():
         for name, s in signals.items():
             if name == "always_up":
                 continue
-            G["lo"] = s[G.index].astype(float)
-            G["ls"] = np.where(s[G.index], 1.0, -1.0)
+            sg = s[G.index]
+            H_ = G[sg.notna()].copy()
+            H_["lo"] = sg[sg.notna()].astype(float)
+            H_["ls"] = np.where(sg[sg.notna()].astype(bool), 1.0, -1.0)
             ppy = 252 if grp == "us" else 365
+            if len(H_) < len(G):
+                bh2 = strat_returns(H_.assign(bh=1.0), "bh")
+                res[f"buy_hold_same_rows_as_{name}"] = {"all": perf(bh2, ppy), "2026": perf(bh2[bh2.index.year == 2026], ppy)}
             for mode in ["lo", "ls"]:
-                d = strat_returns(G, mode)
+                d = strat_returns(H_, mode)
                 daily[f"{grp}_{name}_{mode}"] = d
                 res[f"{name}_{'long_flat' if mode == 'lo' else 'long_short'}"] = {
                     "all": perf(d, ppy), "2026": perf(d[d.index.year == 2026], ppy),
